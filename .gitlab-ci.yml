@@ -69,7 +69,7 @@ check-code-style:
   stage: check
   allow_failure: true
   before_script:
-    - dnf install -y python3 git patch uncrustify
+    - dnf install -y python3 git patch diffutils uncrustify
   script:
     - if [[ x"$CI_MERGE_REQUEST_TARGET_BRANCH_NAME" != "x" ]]; then
         git remote add target $CI_MERGE_REQUEST_PROJECT_URL.git;

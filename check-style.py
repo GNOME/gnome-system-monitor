@@ -89,15 +89,15 @@ def reformat_files(files, rewrite):
 
 
 parser = argparse.ArgumentParser(description='Check code style.')
-parser.add_argument('--all', type=bool,
+parser.add_argument('--all',
                     action=argparse.BooleanOptionalAction,
                     help='Format all source files')
 parser.add_argument('--sha', metavar='SHA', type=str,
                     help='SHA for the commit to compare HEAD with')
-parser.add_argument('--dry-run', '-d', type=bool,
+parser.add_argument('--dry-run', '-d',
                     action=argparse.BooleanOptionalAction,
                     help='Only print changes to stdout, do not change code')
-parser.add_argument('--rewrite', '-r', type=bool,
+parser.add_argument('--rewrite', '-r',
                     action=argparse.BooleanOptionalAction,
                     help='Whether to amend the result to the last commit (e.g. \'git rebase --exec "%(prog)s -r"\')')
 
