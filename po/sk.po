@@ -12,9 +12,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-system-monitor\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-system-monitor/issues\n"
-"POT-Creation-Date: 2026-03-14 20:51+0000\n"
-"PO-Revision-Date: 2026-04-16 15:48+0200\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-system-monitor/"
+"issues\n"
+"POT-Creation-Date: 2026-10-06 21:02+0000\n"
+"PO-Revision-Date: 2026-12-26 16:56+0100\n"
 "Last-Translator: Dušan Kazik <prescott66@gmail.com>\n"
 "Language-Team: slovenčina <gnome-sk-list@gnome.org>\n"
 "Language: sk\n"
@@ -66,7 +67,8 @@ msgid "GNOME System Monitor"
 msgstr "GNOME monitor systému"
 
 # desktop entry comment
-#: data/gnome-system-monitor-kde.desktop.in.in:3 data/org.gnome.SystemMonitor.desktop.in.in:3
+#: data/gnome-system-monitor-kde.desktop.in.in:3
+#: data/org.gnome.SystemMonitor.desktop.in.in:3
 msgid "View current processes and monitor system state"
 msgstr "Zobrazuje aktuálne procesy a monitoruje stav systému"
 
@@ -124,23 +126,23 @@ msgstr "Priradenie k procesoru"
 
 #: data/shortcuts-dialog.ui:70
 msgctxt "shortcuts dialog"
-msgid "Send Stop Signal"
-msgstr "Odoslať signál na zastavenie"
+msgid "Send Stop (Pause) Signal"
+msgstr "Odoslať signál na pozastavenie"
 
 #: data/shortcuts-dialog.ui:76
 msgctxt "shortcuts dialog"
-msgid "Send Continue Signal"
+msgid "Send Continue (Resume) Signal"
 msgstr "Odoslať signál na pokračovanie"
 
 #: data/shortcuts-dialog.ui:82
 msgctxt "shortcuts dialog"
-msgid "Send Terminate Signal"
+msgid "Send Terminate (End Process) Signal"
 msgstr "Odoslať signál na ukončenie"
 
 #: data/shortcuts-dialog.ui:88
 msgctxt "shortcuts dialog"
-msgid "Send Kill Signal"
-msgstr "Odoslať signál na zabitie"
+msgid "Send Kill (Force Stop) Signal"
+msgstr "Odoslať signál na vynútené zastavenie"
 
 #: data/shortcuts-dialog.ui:95
 msgctxt "shortcuts dialog"
@@ -226,14 +228,15 @@ msgid "_Resources"
 msgstr "Pro_striedky"
 
 # zobrazuje sa, keď je len jeden; inak nasledujúci reťazec
-#: data/interface.ui:103 data/preferences.ui:50 data/procproperties.ui:111 src/interface.cpp:272
-#: src/proctable.cpp:345
+#: data/interface.ui:103 data/preferences.ui:50 data/procproperties.ui:111
+#: src/interface.cpp:272 src/proctable.cpp:349
 #, no-c-format
 msgid "CPU"
 msgstr "Procesor"
 
 # GtkLabel label
-#: data/interface.ui:134 data/procproperties.ui:127 src/interface.cpp:311 src/proctable.cpp:352
+#: data/interface.ui:134 data/procproperties.ui:127 src/interface.cpp:311
+#: src/proctable.cpp:356
 msgid "Memory"
 msgstr "Pamäť"
 
@@ -523,20 +526,22 @@ msgstr "Vla_stná"
 msgid "Set _Affinity…"
 msgstr "_Pripnúť k procesoru…"
 
-#: data/menus.ui:147 data/procproperties.ui:285
-msgid "_Stop…"
-msgstr "_Zastaviť…"
+#: data/menus.ui:147 src/procproperties.cpp:245
+msgid "_Pause…"
+msgstr "_Pozastaviť…"
 
 # tab GtkLabel label
 #: data/menus.ui:151 src/procproperties.cpp:248
 msgid "_Resume"
 msgstr "_Pokračovať"
 
-#: data/menus.ui:155 src/procproperties.cpp:245
-msgid "_Terminate…"
+#. Translators: This is the imperative form of the "end" verb,
+#. where the user chooses to terminate the selected process(es) softly.
+#: data/menus.ui:159
+msgid "_End…"
 msgstr "_Ukončiť…"
 
-#: data/menus.ui:159 data/procproperties.ui:292
+#: data/menus.ui:163 data/procproperties.ui:292
 msgid "_Force Stop…"
 msgstr "Vynú_tiť zastavenie…"
 
@@ -548,7 +553,8 @@ msgstr "Otvorené súbory"
 # column title
 #: data/openfiles.ui:45
 msgctxt ""
-"FD here means File Descriptor. Use a short translation if possible, and at most 2-3 characters"
+"FD here means File Descriptor. Use a short translation if possible, and at "
+"most 2-3 characters"
 msgid "FD"
 msgstr "FD"
 
@@ -587,28 +593,31 @@ msgstr "Zobrazuje a spravuje systémové prostriedky"
 # desc
 #: data/org.gnome.SystemMonitor.metainfo.xml.in.in:10
 msgid ""
-"System Monitor is a process viewer and system monitor with an attractive, easy-to-use interface."
+"System Monitor is a process viewer and system monitor with an attractive, "
+"easy-to-use interface."
 msgstr ""
-"Monitor systému je zobrazovač procesov a monitor systému s atraktívnym a ľahko použiteľným "
-"rozhraním."
+"Monitor systému je zobrazovač procesov a monitor systému s atraktívnym a "
+"ľahko použiteľným rozhraním."
 
 #: data/org.gnome.SystemMonitor.metainfo.xml.in.in:14
 msgid ""
-"System Monitor can help you find out what applications are using the processor or the memory of "
-"your computer, can manage the running applications, force stop processes not responding, and change "
-"the state or priority of existing processes."
+"System Monitor can help you find out what applications are using the "
+"processor or the memory of your computer, can manage the running "
+"applications, force stop processes not responding, and change the state or "
+"priority of existing processes."
 msgstr ""
-"Monitor systému vám pomôže zistiť, ktoré aplikácie používajú procesor alebo pamäť vášho počítača. "
-"Taktiež vám uľahčí správu spustených aplikácií, vynútené ukončenie neodpovedajúcich procesov a "
-"zmenu stavu alebo priority existujúcich procesov."
+"Monitor systému vám pomôže zistiť, ktoré aplikácie používajú procesor alebo "
+"pamäť vášho počítača. Taktiež vám uľahčí správu spustených aplikácií, "
+"vynútené ukončenie neodpovedajúcich procesov a zmenu stavu alebo priority "
+"existujúcich procesov."
 
 #: data/org.gnome.SystemMonitor.metainfo.xml.in.in:20
 msgid ""
-"The resource graphs feature shows you a quick overview of what is going on with your computer "
-"displaying recent network, memory and processor usage."
+"The resource graphs feature shows you a quick overview of what is going on "
+"with your computer displaying recent network, memory and processor usage."
 msgstr ""
-"Grafy prostriedkov zobrazujú rýchly prehľad toho, čo sa deje s vaším počítačom (nedávne využitie "
-"siete, pamäte a procesora)."
+"Grafy prostriedkov zobrazujú rýchly prehľad toho, čo sa deje s vaším "
+"počítačom (nedávne využitie siete, pamäte a procesora)."
 
 # summary
 #: data/org.gnome.SystemMonitor.metainfo.xml.in.in:28
@@ -624,6 +633,10 @@ msgstr "Prehľad prostriedkov"
 #: data/org.gnome.SystemMonitor.metainfo.xml.in.in:36
 msgid "File Systems view"
 msgstr "Zobrazenie súborových systémov"
+
+#: data/org.gnome.SystemMonitor.metainfo.xml.in.in:46
+msgid "The GNOME Project"
+msgstr "Projekt GNOME"
 
 # desktop entry keywords
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
@@ -743,22 +756,22 @@ msgid "Process ID"
 msgstr "ID procesu"
 
 # column title
-#: data/procproperties.ui:37 src/proctable.cpp:338
+#: data/procproperties.ui:37 src/proctable.cpp:342
 msgid "User"
 msgstr "Používateľ"
 
 # column title
-#: data/procproperties.ui:55 data/procproperties.ui:90 src/proctable.cpp:339
+#: data/procproperties.ui:55 data/procproperties.ui:90 src/proctable.cpp:343
 msgid "Status"
 msgstr "Stav"
 
 # column title
-#: data/procproperties.ui:58 src/proctable.cpp:347
+#: data/procproperties.ui:58 src/proctable.cpp:351
 msgid "Started"
 msgstr "Čas štartu"
 
 # column title
-#: data/procproperties.ui:74 src/proctable.cpp:366
+#: data/procproperties.ui:74 src/proctable.cpp:370
 msgid "Priority"
 msgstr "Priorita"
 
@@ -767,50 +780,58 @@ msgid "Usage"
 msgstr "Využitie"
 
 # column title
-#: data/procproperties.ui:143 src/proctable.cpp:346
+#: data/procproperties.ui:143 src/proctable.cpp:350
 msgid "CPU Time"
 msgstr "Čas procesora"
 
 # column title
-#: data/procproperties.ui:159 src/proctable.cpp:340
+#: data/procproperties.ui:159 src/proctable.cpp:344
 msgid "Virtual Memory"
 msgstr "Virtuálna pamäť"
 
 # column title
-#: data/procproperties.ui:175 src/proctable.cpp:341
+#: data/procproperties.ui:175 src/proctable.cpp:345
 msgid "Resident Memory"
 msgstr "Rezidentná pamäť"
 
 # column title
-#: data/procproperties.ui:191 src/proctable.cpp:342
+#: data/procproperties.ui:191 src/proctable.cpp:346
 msgid "Writable Memory"
 msgstr "Zapisovateľná pamäť"
 
 # column title
-#: data/procproperties.ui:207 src/proctable.cpp:343
+#: data/procproperties.ui:207 src/proctable.cpp:347
 msgid "Shared Memory"
 msgstr "Zdieľaná pamäť"
 
 # column title
-#: data/procproperties.ui:227 src/proctable.cpp:350
+#: data/procproperties.ui:227 src/proctable.cpp:354
 msgid "Security Context"
 msgstr "Bezpečnostný kontext"
 
 # column title
-#: data/procproperties.ui:237 src/proctable.cpp:351
+#: data/procproperties.ui:237 src/proctable.cpp:355
 msgid "Command Line"
 msgstr "Príkazový riadok"
 
 # column title
 #. xgettext: combined noun, the function the process is waiting in, see wchan ps(1)
-#: data/procproperties.ui:247 src/proctable.cpp:354
+#: data/procproperties.ui:247 src/proctable.cpp:358
 msgid "Waiting Channel"
 msgstr "Čakací kanál"
 
 # column title
-#: data/procproperties.ui:257 src/proctable.cpp:355
+#: data/procproperties.ui:257 src/proctable.cpp:359
 msgid "Control Group"
 msgstr "Kontrolná skupina"
+
+# action menu entry
+#: data/procproperties.ui:285 src/proctable.cpp:133
+msgid "_End Process…"
+msgid_plural "_End Processes…"
+msgstr[0] "_Ukončiť procesy…"
+msgstr[1] "_Ukončiť proces…"
+msgstr[2] "_Ukončiť procesy…"
 
 # PK: tu neviem kde to je
 # PM: je to názov vlastnosti widgetu
@@ -821,10 +842,11 @@ msgstr "Ďalšie akcie"
 
 #: data/renice.ui:4
 msgid ""
-"The priority of a process is given by its nice value. A lower nice value corresponds to a higher "
-"priority."
+"The priority of a process is given by its nice value. A lower nice value "
+"corresponds to a higher priority."
 msgstr ""
-"Priorita procesu je určená jeho hodnotou ohľaduplnosti. Nižšia hodnota znamená vyššiu prioritu."
+"Priorita procesu je určená jeho hodnotou ohľaduplnosti. Nižšia hodnota "
+"znamená vyššiu prioritu."
 
 #: data/renice.ui:9 data/setaffinity.ui:20 src/procdialogs.cpp:194
 msgid "_Cancel"
@@ -881,6 +903,18 @@ msgstr "Afinita nie je podporovaná"
 msgid "Priority failed on %i: %s"
 msgstr "Priorita zlyhala na %i: %s"
 
+#: src/actions/gsm-actions.c:98
+msgid "Kill helper failed"
+msgstr "Pomocný program na odoslanie signálu procesu zlyhal"
+
+#: src/actions/gsm-actions.c:236
+msgid "Affinity helper failed"
+msgstr "Pomocný program na nastavenie afinity procesora zlyhal"
+
+#: src/actions/gsm-actions.c:325
+msgid "Priority helper failed"
+msgstr "Pomocný program na nastavenie priority zlyhal"
+
 # cmd context
 #: src/application.cpp:394
 msgid "A simple process and system monitor."
@@ -906,7 +940,8 @@ msgstr "Zobrazí kartu „Súborové systémy“"
 msgid "Open Failed"
 msgstr "Otvorené súbory"
 
-#: src/disks.c:381 src/procactions.cpp:78 src/procactions.cpp:224 src/setaffinity.cpp:124
+#: src/disks.c:381 src/procactions.cpp:78 src/procactions.cpp:224
+#: src/setaffinity.cpp:124
 msgid "_Close"
 msgstr "_Zavrieť"
 
@@ -1135,12 +1170,13 @@ msgstr "Režim „Solaris“ pre percentuálne využitie procesora"
 # gsettings description
 #: src/org.gnome.gnome-system-monitor.gschema.xml.in:32
 msgid ""
-"If TRUE, system-monitor operates in “Solaris mode” where a task’s CPU usage is divided by the total "
-"number of CPUs. Otherwise, it operates in “Irix mode”."
+"If TRUE, system-monitor operates in “Solaris mode” where a task’s CPU usage "
+"is divided by the total number of CPUs. Otherwise, it operates in “Irix "
+"mode”."
 msgstr ""
-"Pri nastavení na true, monitor systému bude pracovať v režime „Solaris“, kde je využite procesora "
-"pre každý proces rozdelené podľa celkového počtu jadier procesora. Inak predvolene pracuje v režime "
-"„Irix“."
+"Pri nastavení na true, monitor systému bude pracovať v režime „Solaris“, kde "
+"je využite procesora pre každý proces rozdelené podľa celkového počtu jadier "
+"procesora. Inak predvolene pracuje v režime „Irix“."
 
 #: src/org.gnome.gnome-system-monitor.gschema.xml.in:39
 msgid "Show memory in IEC"
@@ -1174,12 +1210,13 @@ msgstr "Určiť, či sa majú zobraziť informácie o všetkých súborových sy
 # desc
 #: src/org.gnome.gnome-system-monitor.gschema.xml.in:74
 msgid ""
-"Whether to display information about all file systems (including types like “autofs” and “procfs”). "
-"Useful for getting a list of all currently mounted file systems."
+"Whether to display information about all file systems (including types like "
+"“autofs” and “procfs”). Useful for getting a list of all currently mounted "
+"file systems."
 msgstr ""
-"Určuje, či sa majú zobraziť informácie o všetkých súborových systémoch (vrátane typov ako „autofs“ "
-"a „procfs“). Toto je užitočné na získanie zoznamu všetkých momentálne pripojených súborových "
-"systémov."
+"Určuje, či sa majú zobraziť informácie o všetkých súborových systémoch "
+"(vrátane typov ako „autofs“ a „procfs“). Toto je užitočné na získanie "
+"zoznamu všetkých momentálne pripojených súborových systémov."
 
 # gsettings summary
 #: src/org.gnome.gnome-system-monitor.gschema.xml.in:81
@@ -1205,7 +1242,8 @@ msgstr "Rozbaliť sekciu s procesormi po spustení"
 
 #: src/org.gnome.gnome-system-monitor.gschema.xml.in:116
 msgid "Whether to expand the CPU section in the resources tab on startup."
-msgstr "Určuje, či sa má v prostriedkoch rozbaliť sekcia s procesormi po spustení."
+msgstr ""
+"Určuje, či sa má v prostriedkoch rozbaliť sekcia s procesormi po spustení."
 
 #: src/org.gnome.gnome-system-monitor.gschema.xml.in:123
 msgid "Expand memory section on startup"
@@ -1213,7 +1251,8 @@ msgstr "Rozbaliť sekciu s pamäťou po spustení"
 
 #: src/org.gnome.gnome-system-monitor.gschema.xml.in:125
 msgid "Whether to expand the memory section in the resources tab on startup."
-msgstr "Určuje, či sa má v prostriedkoch rozbaliť sekcia s pamäťou po spustení."
+msgstr ""
+"Určuje, či sa má v prostriedkoch rozbaliť sekcia s pamäťou po spustení."
 
 #: src/org.gnome.gnome-system-monitor.gschema.xml.in:132
 msgid "Expand network section on startup"
@@ -1221,7 +1260,8 @@ msgstr "Rozbaliť sekciu so sieťou po spustení"
 
 #: src/org.gnome.gnome-system-monitor.gschema.xml.in:134
 msgid "Whether to expand the network section in the resources tab on startup."
-msgstr "Určuje, či sa má v prostriedkoch rozbaliť sekcia so sieťou po spustení."
+msgstr ""
+"Určuje, či sa má v prostriedkoch rozbaliť sekcia so sieťou po spustení."
 
 #: src/org.gnome.gnome-system-monitor.gschema.xml.in:141
 msgid "Expand disks section on startup"
@@ -1235,7 +1275,9 @@ msgstr "Farby jadier procesorov"
 # gsettings description
 #: src/org.gnome.gnome-system-monitor.gschema.xml.in:166
 msgid "Each entry is in the format (CPU#, Hexadecimal color value)"
-msgstr "Každá položka je vo formáte (číslo procesora, hodnota farby v šestnástkovej sústave)"
+msgstr ""
+"Každá položka je vo formáte (číslo procesora, hodnota farby v šestnástkovej "
+"sústave)"
 
 # gsettings summary
 #: src/org.gnome.gnome-system-monitor.gschema.xml.in:173
@@ -1284,9 +1326,12 @@ msgstr "Zobraziť pamäť v logaritmickej mierke"
 # gsettings description
 #: src/org.gnome.gnome-system-monitor.gschema.xml.in:231
 #: src/org.gnome.gnome-system-monitor.gschema.xml.in:240
-msgid "If TRUE, system-monitor shows the CPU chart as a stacked area chart instead of a line chart."
+msgid ""
+"If TRUE, system-monitor shows the CPU chart as a stacked area chart instead "
+"of a line chart."
 msgstr ""
-"Pri nastavení na true, monitor systému zobrazí graf procesora ako zoskupený namiesto čiarového."
+"Pri nastavení na true, monitor systému zobrazí graf procesora ako zoskupený "
+"namiesto čiarového."
 
 # gsettings summary
 #: src/org.gnome.gnome-system-monitor.gschema.xml.in:238
@@ -1295,17 +1340,21 @@ msgstr "Zobrazí graf procesora ako zoskupený"
 
 # gsettings summary
 #: src/org.gnome.gnome-system-monitor.gschema.xml.in:247
-msgid "Show CPU, Memory, Network, and Disk charts as smooth graphs using Bezier curves"
-msgstr "Zobraziť hladké grafy procesora, pamäte, siete a disku použitím Bezierovych kriviek"
+msgid ""
+"Show CPU, Memory, Network, and Disk charts as smooth graphs using Bezier "
+"curves"
+msgstr ""
+"Zobraziť hladké grafy procesora, pamäte, siete a disku použitím Bezierovych "
+"kriviek"
 
 # gsettings description
 #: src/org.gnome.gnome-system-monitor.gschema.xml.in:249
 msgid ""
-"If TRUE, system-monitor shows the CPU, Memory, Network, and Disk charts as smoothed graphs, "
-"otherwise as line charts."
+"If TRUE, system-monitor shows the CPU, Memory, Network, and Disk charts as "
+"smoothed graphs, otherwise as line charts."
 msgstr ""
-"Pri nastavení na true, monitor systému zobrazí grafy procesora, pamäte, siete a disku ako hladké "
-"namiesto čiarových."
+"Pri nastavení na true, monitor systému zobrazí grafy procesora, pamäte, "
+"siete a disku ako hladké namiesto čiarových."
 
 # GtkLabel label
 #: src/org.gnome.gnome-system-monitor.gschema.xml.in:256
@@ -1706,7 +1755,7 @@ msgid "Open files sort order"
 msgstr "Poradie triedenia otvorených súborov"
 
 # column title
-#: src/prefsdialog.cpp:86 src/prefsdialog.cpp:137
+#: src/prefsdialog.cpp:90 src/prefsdialog.cpp:153
 msgid "Icon"
 msgstr "Ikona"
 
@@ -1736,8 +1785,8 @@ msgstr "Ukončiť %s?"
 #. xgettext: primary alert message for stopping single process
 #: src/procdialogs.cpp:134
 #, c-format
-msgid "Stop %s?"
-msgstr "Zastaviť %s?"
+msgid "Temporarily Stop %s?"
+msgstr "Dočasne zastaviť %s?"
 
 #. xgettext: primary alert message for killing multiple processes
 #: src/procdialogs.cpp:145
@@ -1758,21 +1807,24 @@ msgstr[0] "_Ukončiť %d vybraných procesov?"
 msgstr[1] "_Ukončiť %d vybraný proces?"
 msgstr[2] "_Ukončiť %d vybrané procesy?"
 
-# action menu entry
 #. SIGSTOP
 #. xgettext: primary alert message for stopping multiple processes
 #: src/procdialogs.cpp:159
 #, c-format
-msgid "Stop Selected Process?"
-msgid_plural "Stop %d Selected Processes?"
-msgstr[0] "Za_staviť %d vybraných procesov?"
-msgstr[1] "Za_staviť %d vybraný proces?"
-msgstr[2] "Za_staviť %d vybrané procesy?"
+msgid "Temporarily Stop Selected Process?"
+msgid_plural "Temporarily Stop %d Selected Processes?"
+msgstr[0] "Dočasne zastaviť %d vybraných procesov?"
+msgstr[1] "Dočasne zastaviť vybraný proces?"
+msgstr[2] "Dočasne zastaviť %d vybrané procesy?"
 
 #. xgettext: secondary alert message
 #: src/procdialogs.cpp:170
-msgid "Force stopping processes can result in data loss, crashes, and system failures"
-msgstr "Vynútené zastavenie procesov môže mať za následok stratu údajov, pády a zlyhania systému"
+msgid ""
+"Force stopping processes can result in data loss, crashes, and system "
+"failures"
+msgstr ""
+"Vynútené zastavenie procesov môže mať za následok stratu údajov, pády a "
+"zlyhania systému"
 
 #: src/procdialogs.cpp:172
 msgid "_Force Stop"
@@ -1781,7 +1833,9 @@ msgstr "_Vynútiť zastavenie"
 #. xgettext: secondary alert message
 #: src/procdialogs.cpp:177
 msgid "Ending processes can result in data loss, crashes, and system failures"
-msgstr "Ukončenie procesov môže mať za následok stratu údajov, pády a zlyhania systému"
+msgstr ""
+"Ukončenie procesov môže mať za následok stratu údajov, pády a zlyhania "
+"systému"
 
 #: src/procdialogs.cpp:179
 msgid "_End"
@@ -1790,12 +1844,14 @@ msgstr "_Ukončiť"
 #. SIGSTOP
 #. xgettext: secondary alert message
 #: src/procdialogs.cpp:184
-msgid "Stopping processes can result in data loss, crashes, and system failures"
+msgid ""
+"Stopping (pausing) processes can result in data loss, crashes, and system "
+"failures"
 msgstr "Zastavenie procesov môže mať za následok stratu údajov, pády a zlyhania systému"
 
 #: src/procdialogs.cpp:186
-msgid "_Stop"
-msgstr "_Zastaviť"
+msgid "_Pause"
+msgstr "_Pozastaviť"
 
 # dialog title
 #: src/procdialogs.cpp:278
@@ -1812,41 +1868,33 @@ msgstr[0] "Zmení prioritu %d vybraných procesov"
 msgstr[1] "Zmení prioritu vybraného procesu"
 msgstr[2] "Zmení prioritu %d vybraných procesov"
 
-# action menu entry
-#: src/proctable.cpp:129
-msgid "_End Process…"
-msgid_plural "_End Processes…"
-msgstr[0] "_Ukončiť procesy…"
-msgstr[1] "_Ukončiť proces…"
-msgstr[2] "_Ukončiť procesy…"
-
-#: src/proctable.cpp:337
+#: src/proctable.cpp:341
 msgid "Name"
 msgstr "Meno"
 
 # column title
-#: src/proctable.cpp:344
+#: src/proctable.cpp:348
 msgid "X Server Memory"
 msgstr "Pamäť X servera"
 
 # column title
-#: src/proctable.cpp:348
+#: src/proctable.cpp:352
 msgid "Nice"
 msgstr "Ohľaduplnosť"
 
 # column title
-#: src/proctable.cpp:349
+#: src/proctable.cpp:353
 msgid "ID"
 msgstr "Identifikátor"
 
 # PK: nie som si isty
 # column title
-#: src/proctable.cpp:356
+#: src/proctable.cpp:360
 msgid "Unit"
 msgstr "Jednotka"
 
 # column title
-#: src/proctable.cpp:357
+#: src/proctable.cpp:361
 msgid "Session"
 msgstr "Relácia"
 
@@ -1854,29 +1902,29 @@ msgstr "Relácia"
 # column title
 #. TRANSLATORS: Seat = i.e. the physical seat the session of the process belongs to, only
 #. for multi-seat environments. See http://en.wikipedia.org/wiki/Multiseat_configuration
-#: src/proctable.cpp:360
+#: src/proctable.cpp:364
 msgid "Seat"
 msgstr "Sedenie"
 
 # column title
-#: src/proctable.cpp:361
+#: src/proctable.cpp:365
 msgid "Owner"
 msgstr "Vlastník"
 
-#: src/proctable.cpp:362
+#: src/proctable.cpp:366
 msgid "Disk Read Total"
 msgstr "Celkové čítanie z disku"
 
-#: src/proctable.cpp:363
+#: src/proctable.cpp:367
 msgid "Disk Write Total"
 msgstr "Celkový zápis na disk"
 
-#: src/proctable.cpp:364
+#: src/proctable.cpp:368
 msgid "Disk Read"
 msgstr "Čítanie z disku"
 
 # gsettings summary
-#: src/proctable.cpp:365
+#: src/proctable.cpp:369
 msgid "Disk Write"
 msgstr "Zápis na disk"
 
@@ -1985,10 +2033,31 @@ msgid "Very Low Priority"
 msgstr "Veľmi nízka priorita"
 
 #. xgettext: rate, 10MiB/s or 10Mbit/s
-#: src/util.cpp:742
+#: src/util.cpp:690
 #, c-format
 msgid "%s/s"
 msgstr "%s/s"
+
+#~ msgid "_Stop…"
+#~ msgstr "_Zastaviť…"
+
+#~ msgid "_Terminate…"
+#~ msgstr "_Ukončiť…"
+
+#, c-format
+#~ msgid "Stop %s?"
+#~ msgstr "Zastaviť %s?"
+
+# action menu entry
+#, c-format
+#~ msgid "Stop Selected Process?"
+#~ msgid_plural "Stop %d Selected Processes?"
+#~ msgstr[0] "Za_staviť %d vybraných procesov?"
+#~ msgstr[1] "Za_staviť %d vybraný proces?"
+#~ msgstr[2] "Za_staviť %d vybrané procesy?"
+
+#~ msgid "_Stop"
+#~ msgstr "_Zastaviť"
 
 #~ msgctxt "shortcut window"
 #~ msgid "General"
@@ -2062,9 +2131,6 @@ msgstr "%s/s"
 #~ msgid "_Search for Open Files…"
 #~ msgstr "Hľadať _otvorené súbory…"
 
-#~ msgid "The GNOME Project"
-#~ msgstr "Projekt GNOME"
-
 # action menu entry
 #~ msgid "Open _Files"
 #~ msgstr "Otvorené _súbory"
@@ -2074,11 +2140,11 @@ msgstr "%s/s"
 #~ msgstr "Vlastná"
 
 #~ msgid ""
-#~ "<small><i><b>Note:</b> The priority of a process is given by its nice value. A lower nice value "
-#~ "corresponds to a higher priority.</i></small>"
+#~ "<small><i><b>Note:</b> The priority of a process is given by its nice "
+#~ "value. A lower nice value corresponds to a higher priority.</i></small>"
 #~ msgstr ""
-#~ "<small><i><b>Poznámka:</b> Priorita procesu je určená jeho hodnotou ohľaduplnosti. Nižšia "
-#~ "hodnota znamená vyššiu prioritu.</i></small>"
+#~ "<small><i><b>Poznámka:</b> Priorita procesu je určená jeho hodnotou "
+#~ "ohľaduplnosti. Nižšia hodnota znamená vyššiu prioritu.</i></small>"
 
 #~ msgid "N/A"
 #~ msgstr "-"
@@ -2142,25 +2208,28 @@ msgstr "%s/s"
 #~ msgstr[2] "Naozaj chcete zastaviť %d vybrané procesy?"
 
 #~ msgid ""
-#~ "Killing a process may destroy data, break the session or introduce a security risk. Only "
-#~ "unresponsive processes should be killed."
+#~ "Killing a process may destroy data, break the session or introduce a "
+#~ "security risk. Only unresponsive processes should be killed."
 #~ msgstr ""
-#~ "Zabitím procesu môžete zničiť údaje, prerušiť bežiacu reláciu alebo vytvoriť bezpečnostné "
-#~ "riziko. Len procesy, ktoré neodpovedajú, by mali byť zabité."
+#~ "Zabitím procesu môžete zničiť údaje, prerušiť bežiacu reláciu alebo "
+#~ "vytvoriť bezpečnostné riziko. Len procesy, ktoré neodpovedajú, by mali "
+#~ "byť zabité."
 
 #~ msgid ""
-#~ "Ending a process may destroy data, break the session or introduce a security risk. Only "
-#~ "unresponsive processes should be ended."
+#~ "Ending a process may destroy data, break the session or introduce a "
+#~ "security risk. Only unresponsive processes should be ended."
 #~ msgstr ""
-#~ "Ukončením procesu môžete zničiť údaje, prerušiť bežiacu reláciu alebo vytvoriť bezpečnostné "
-#~ "riziko. Len procesy, ktoré neodpovedajú, by mali byť ukončené."
+#~ "Ukončením procesu môžete zničiť údaje, prerušiť bežiacu reláciu alebo "
+#~ "vytvoriť bezpečnostné riziko. Len procesy, ktoré neodpovedajú, by mali "
+#~ "byť ukončené."
 
 #~ msgid ""
-#~ "Stopping a process may destroy data, break the session or introduce a security risk. Only "
-#~ "unresponsive processes should be stopped."
+#~ "Stopping a process may destroy data, break the session or introduce a "
+#~ "security risk. Only unresponsive processes should be stopped."
 #~ msgstr ""
-#~ "Zastavením procesu môžete zničiť údaje, prerušiť bežiacu reláciu alebo vytvoriť bezpečnostné "
-#~ "riziko. Len procesy, ktoré neodpovedajú, by mali byť zastavené."
+#~ "Zastavením procesu môžete zničiť údaje, prerušiť bežiacu reláciu alebo "
+#~ "vytvoriť bezpečnostné riziko. Len procesy, ktoré neodpovedajú, by mali "
+#~ "byť zastavené."
 
 #, c-format
 #~ msgid "CPU %d"
@@ -2176,8 +2245,11 @@ msgstr "%s/s"
 #~ msgid "Received invalid color data\n"
 #~ msgstr "Prijaté neplatné dáta farieb\n"
 
-#~ msgid "Main window size and position in the form (width, height, xpos, ypos)"
-#~ msgstr "Veľkosť a poloha hlavného okna vo formulári (šírka, výška, xpozícia, ypozícia)"
+#~ msgid ""
+#~ "Main window size and position in the form (width, height, xpos, ypos)"
+#~ msgstr ""
+#~ "Veľkosť a poloha hlavného okna vo formulári (šírka, výška, xpozícia, "
+#~ "ypozícia)"
 
 #~ msgid "Set network totals unit separately"
 #~ msgstr "Nastaviť celkovú jednotku siete oddelene"
