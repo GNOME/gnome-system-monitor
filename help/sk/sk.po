@@ -1,0 +1,2058 @@
+# Slovak translation for gnome-system-monitor.
+# Copyright (C) 2026 gnome-system-monitor's COPYRIGHT HOLDER
+# This file is distributed under the same license as the gnome-system-monitor package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-system-monitor main\n"
+"POT-Creation-Date: 2026-07-20 07:08+0000\n"
+"PO-Revision-Date: 2026-04-11 13:35+0200\n"
+"Last-Translator: \n"
+"Language-Team: Slovak <sk@li.org>\n"
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 1 : (n>=2 && n<=4) ? 2 : 0;\n"
+"X-Generator: Poedit 3.9\n"
+
+#. Put one translator per line, in the form NAME <EMAIL>, YEAR1, YEAR2
+msgctxt "_"
+msgid "translator-credits"
+msgstr "Peter Vančo <petervanco347@gmail.com>"
+
+#. (itstool) path: credit/name
+#: C/memory-map-what.page:12 C/process-identify-file.page:11
+#: C/process-explain.page:11 C/process-columns.page:11
+#: C/process-update-speed.page:11 C/cpu-multicore.page:11
+#: C/process-many.page:11 C/process-priority-change.page:14
+#: C/commandline.page:11 C/mem-swap.page:12 C/solaris-mode.page:11
+#: C/process-priority-what.page:11 C/process-files.page:11
+#: C/process-identify-hog.page:11 C/units.page:11 C/cpu-check.page:15
+#: C/net-bits.page:11 C/fs-device.page:13 C/fs-diskusage.page:13
+#: C/process-forcequit.page:9 C/memory-map-use.page:13 C/mem-check.page:12
+#: C/cpu-mem-normal.page:11 C/fs-info.page:13 C/net-check.page:11
+#: C/index.page:14 C/process-kill.page:12 C/process-status.page:14
+#: C/fs-showall.page:11
+msgid "Phil Bull"
+msgstr "Phil Bull"
+
+#. (itstool) path: credit/years
+#: C/memory-map-what.page:14 C/process-identify-file.page:13
+#: C/process-explain.page:13 C/process-update-speed.page:13
+#: C/commandline.page:13 C/mem-swap.page:14 C/solaris-mode.page:13
+#: C/process-priority-what.page:19 C/process-identify-hog.page:13
+#: C/units.page:13 C/net-bits.page:13 C/process-forcequit.page:11
+#: C/memory-map-use.page:15 C/mem-check.page:14 C/net-check.page:13
+msgid "2011"
+msgstr "2011"
+
+#. (itstool) path: credit/name
+#: C/memory-map-what.page:18 C/process-identify-file.page:17
+#: C/process-explain.page:17 C/process-columns.page:17
+#: C/process-update-speed.page:17 C/commandline.page:16 C/mem-swap.page:18
+#: C/solaris-mode.page:17 C/process-priority-what.page:17
+#: C/process-identify-hog.page:17 C/units.page:17 C/net-bits.page:17
+#: C/memory-map-use.page:19 C/mem-check.page:18 C/net-check.page:17
+msgid "Michael Hill"
+msgstr "Michael Hill"
+
+#. (itstool) path: credit/years
+#: C/memory-map-what.page:20 C/process-identify-file.page:19
+#: C/process-explain.page:19 C/process-columns.page:19
+#: C/process-update-speed.page:19 C/mem-swap.page:20 C/solaris-mode.page:19
+#: C/process-priority-what.page:13 C/process-identify-hog.page:19
+#: C/units.page:19 C/net-bits.page:19 C/memory-map-use.page:21
+#: C/mem-check.page:20 C/net-check.page:19
+msgid "2011, 2014"
+msgstr "2011, 2014"
+
+#. (itstool) path: info/desc
+#: C/memory-map-what.page:23
+msgid "The memory map of a process can help diagnose certain memory issues."
+msgstr ""
+"Mapa pamäte procesu môže pomôcť diagnostikovať určité problémy s pamäťou."
+
+#. (itstool) path: page/title
+#: C/memory-map-what.page:27
+msgid "What is a memory map?"
+msgstr "Čo je mapa pamäte?"
+
+#. (itstool) path: page/p
+#: C/memory-map-what.page:40
+msgid ""
+"<gui>Virtual memory</gui> is a representation of the combined <gui>physical "
+"memory</gui> and <link xref=\"mem-swap\">swap space</link> in a system. It "
+"enables running processes to access <em>more</em> than the existing physical "
+"memory by <gui>mapping</gui> locations in physical memory to files on disk."
+msgstr ""
+"<gui>Virtuálna pamäť</gui> je reprezentácia kombinovanej <gui>fyzickej "
+"pamäte</gui> a <link xref=\"mem-swap\">priestoru na výmenu (swap)</link> v "
+"systéme. Umožňuje bežiacim procesom prístup k <em>väčšiemu</em> množstvu, "
+"než je dostupná fyzická pamäť, prostredníctvom <gui>mapovania</gui> lokalít "
+"vo fyzickej pamäti na súbory na disku."
+
+#. (itstool) path: page/p
+#: C/memory-map-what.page:46
+msgid ""
+"When a program is launched, the system assigns it a unique process ID (PID) "
+"and its <em>instructions</em> and <em>data</em> are loaded into memory in "
+"<em>pages</em>. The page table of each process maps the correspondence "
+"between its pages in virtual memory and their location in physical memory. "
+"The <gui>memory map</gui> displays the total virtual memory use of the "
+"process, and can be used to determine the memory cost of running a single or "
+"multiple instances of the program, to ensure the use of the correct shared "
+"libraries, to see the results of adjusting various performance tuning "
+"parameters the program may have, or to diagnose issues such as memory leaks."
+msgstr ""
+"Keď sa spustí program, systém mu pridelí jedinečné identifikačné číslo "
+"procesu (PID) a jeho <em>inštrukcie</em> a <em>dáta</em> sa načítajú do "
+"pamäte v <em>stránkach</em>. Tabuľka stránok každého procesu mapuje "
+"zodpovednosť medzi jej stránkami vo virtuálnej pamäti a ich polohou vo "
+"fyzickej pamäti. <gui>Mapa pamäte</gui> zobrazuje celkové využitie "
+"virtuálnej pamäte procesu a môže sa použiť na určenie nákladov na spustenie "
+"jednej alebo viacerých inštancií programu, na overenie použitia správnych "
+"zdieľaných knižníc, na zistenie výsledkov úprav rôznych parametrov ladenia "
+"výkonu, ktoré program môže mať, alebo na diagnostiku problémov, ako sú úniky "
+"pamäte."
+
+#. (itstool) path: page/p
+#: C/memory-map-what.page:57
+msgid ""
+"If multiple copies of a program are running, the instructions (or <em>text</"
+"em>) of the program only need to be loaded once into physical memory. Each "
+"time a new instance of the program is launched (as a unique process with its "
+"own virtual memory pages), its page table maps the location of the text in "
+"virtual memory to those instructions in the original real memory location. "
+"In addition, any dynamic shared libraries used by the process appear as "
+"distinct in virtual memory, but are shared references to a single copy of "
+"the library's text segment in real memory. When accounting for the total "
+"memory use of a process, it is important to note that the cost of shared "
+"libraries loaded into memory can be spread across all processes currently "
+"using them."
+msgstr ""
+"Ak beží viacero kópií programu, inštrukcie (alebo <em>text</em>) programu je "
+"potrebné načítať do fyzickej pamäte len raz. Pri každom spustení novej "
+"inštancie programu (ako jedinečného procesu s vlastnými stránkami virtuálnej "
+"pamäte) mapuje jeho tabuľka stránok polohu textu vo virtuálnej pamäti na "
+"tieto inštrukcie v pôvodnej skutočnej polohe pamäte. Okrem toho sa akékoľvek "
+"dynamické zdieľané knižnice používané procesom javia ako odlišné vo "
+"virtuálnej pamäti, ale sú zdieľanými odkazmi na jednu kópiu textového "
+"segmentu knižnice v skutočnej pamäti. Pri vyúčtovaní celkového využitia "
+"pamäte procesu je dôležité si uvedomiť, že náklady na zdieľané knižnice "
+"načítané do pamäte môžu byť rozdelené medzi všetky procesy, ktoré ich v "
+"súčasnosti používajú."
+
+#. (itstool) path: page/p
+#: C/memory-map-what.page:69
+msgid ""
+"When the system needs more pages of memory than are available, some of the "
+"existing pages will be <em>paged out</em> or written to the <gui>swap space</"
+"gui>. Text pages are flagged read-execute in memory and don't need to be "
+"written to swap since they can be re-loaded from their original location on "
+"disk. Data pages have read-write permissions, and if modified when in "
+"memory, they are labeled <em>dirty</em>, and when designated for swapping, "
+"must be paged out. When a page in swap space is required by a running "
+"process, it needs to be swapped back in before use, perhaps causing another "
+"page to be paged out."
+msgstr ""
+"Ak systém potrebuje viac stránok pamäte, než je dostupných, niektoré "
+"existujúce stránky budú <em>vypísané</em> (paged out) alebo zapísané do "
+"<gui>priestoru na výmenu (swap)</gui>. Stránky textu sú vo pamäti označené "
+"ako čitateľné a spustiteľné a nepotrebujú byť zapísané do swapu, pretože sa "
+"dajú znovu načítať z ich pôvodnej polohy na disku. Dátové stránky majú práva "
+"na čítanie a zápis a ak sú upravené počas pobytu v pamäti, sú označené ako "
+"<em>špinavé</em> (dirty) a keď sú určené na výmenu, musia byť vypísané. Keď "
+"bežiaci proces potrebuje stránku z priestoru swapu, musí sa pred použitím "
+"vrátiť späť do pamäte, čo môže spôsobiť vypísanie inej stránky."
+
+#. (itstool) path: info/desc
+#: C/process-identify-file.page:22
+msgid "Search for a file that's open to display which process is using it."
+msgstr "Vyhľadať otvorený súbor a zobraziť, ktorý proces ho používa."
+
+#. (itstool) path: page/title
+#: C/process-identify-file.page:25
+msgid "Find which program is using a specific file"
+msgstr "Zistiť, ktorý program používa konkrétny súbor"
+
+#. (itstool) path: page/p
+#: C/process-identify-file.page:33
+msgid ""
+"Sometimes an error message will tell you a device (like the sound device or "
+"the DVD ROM) is busy, or the file you want to edit is in use. To find the "
+"process or processes responsible:"
+msgstr ""
+"Niekedy vám chybové hlásenie povie, že zariadenie (napríklad zvukové "
+"zariadenie alebo DVD mechanika) je obsadené, alebo súbor, ktorý chcete "
+"upravovať, sa používa. Na nájdenie procesu alebo procesov zodpovedných za "
+"tento stav:"
+
+#. (itstool) path: item/p
+#: C/process-identify-file.page:38
+msgid ""
+"Click <guiseq><gui>System Monitor</gui><gui>Search for Open Files</gui></"
+"guiseq>."
+msgstr "Kliknite na <guiseq><gui>Monitor systému</gui><gui>Vyhľadať otvorené súbory</gui></guiseq>."
+
+#. (itstool) path: item/p
+#: C/process-identify-file.page:41
+msgid ""
+"Enter a filename or part of a filename. This could be <file>/dev/snd</file> "
+"for the sound device or <file>/media/cdrom</file> for the DVD ROM."
+msgstr ""
+"Zadajte názov súboru alebo časť názvu súboru. Môže to byť <file>/dev/snd</"
+"file> pre zvukové zariadenie alebo <file>/media/cdrom</file> pre DVD "
+"mechaniku."
+
+#. (itstool) path: item/p
+#: C/process-identify-file.page:45
+msgid "Click <gui>Find</gui>."
+msgstr "Kliknite na <gui>Nájsť</gui>."
+
+#. (itstool) path: page/p
+#: C/process-identify-file.page:49
+msgid ""
+"This will display a list of running processes that are currently accessing "
+"the file or files that match the search. Quitting the program should allow "
+"you to access the device or edit the file."
+msgstr ""
+"Toto zobrazí zoznam bežiacich procesov, ktoré v súčasnosti prístupujú k "
+"súboru alebo súborom, ktoré zodpovedajú vyhľadávaniu. Ukončenie programu by "
+"vám malo umožniť prístup k zariadeniu alebo úpravu súboru."
+
+#. (itstool) path: info/desc
+#: C/process-explain.page:22
+msgid "A process can be manipulated from the process list."
+msgstr "Procesom možno manipulovať zo zoznamu procesov."
+
+#. (itstool) path: page/title
+#: C/process-explain.page:25
+msgid "What is a process?"
+msgstr "Čo je to proces?"
+
+#. (itstool) path: page/p
+#: C/process-explain.page:34
+msgid ""
+"A <gui>process</gui> is a program or application being executed by the "
+"system. When an application is launched, the system assigns a unique process "
+"ID (PID), and its instructions and data are loaded into memory."
+msgstr ""
+"<gui>Proces</gui> je program alebo aplikácia spúšťaná systémom. Keď sa "
+"aplikácia spustí, systém jej pridelí jedinečné identifikačné číslo procesu "
+"(PID) a jej inštrukcie a dáta sa načítajú do pamäte."
+
+#. (itstool) path: page/p
+#: C/process-explain.page:38
+msgid ""
+"The <gui>Processes</gui> tab displays information on processes, and allows "
+"you to <gui>Stop</gui>, <gui>Continue</gui>, <gui>End</gui>, <gui>Kill</"
+"gui>, or change the priority of a process. If you choose to display <gui>All "
+"Processes</gui>, the process list will include <em>system processes</em>, "
+"which run in the background providing various services that keep a computer "
+"running."
+msgstr ""
+"Záložka <gui>Procesy</gui> zobrazuje informácie o procesoch a umožňuje vám "
+"<gui>Zastaviť</gui>, <gui>Pokračovať</gui>, <gui>Ukončiť</gui>, <gui>Vynútiť "
+"ukončenie (Kill)</gui> alebo zmeniť prioritu procesu. Ak zvolíte zobrazenie "
+"<gui>Všetkých procesov</gui>, zoznam procesov bude obsahovať aj "
+"<em>systémové procesy</em>, ktoré bežia na pozadí a poskytujú rôzne služby, "
+"ktoré udržiavajú počítač v chode."
+
+#. (itstool) path: credit/years
+#: C/process-columns.page:13 C/cpu-multicore.page:13 C/process-many.page:13
+#: C/process-priority-change.page:16 C/commandline.page:18
+#: C/process-files.page:13 C/cpu-check.page:17 C/fs-device.page:15
+#: C/fs-diskusage.page:15 C/cpu-mem-normal.page:13 C/fs-info.page:15
+#: C/index.page:16 C/process-kill.page:14 C/process-status.page:16
+#: C/fs-showall.page:13
+msgid "2014"
+msgstr "2014"
+
+#. (itstool) path: info/desc
+#: C/process-columns.page:22
+msgid "Various other columns can be shown in the <gui>Processes</gui> tab."
+msgstr "V záložke <gui>Procesy</gui> možno zobraziť aj rôzne ďalšie stĺpce."
+
+#. (itstool) path: page/title
+#: C/process-columns.page:25
+msgid "Display different information about processes"
+msgstr "Zobraziť rôzne informácie o procesoch"
+
+#. (itstool) path: page/p
+#: C/process-columns.page:27
+msgid "To display different or additional information in the process list:"
+msgstr ""
+"Aby ste zobrazili odlišné alebo dodatočné informácie v zozname procesov:"
+
+#. (itstool) path: item/p
+#: C/process-columns.page:30 C/process-update-speed.page:38 C/net-bits.page:38
+#: C/mem-check.page:65
+msgid "Click <guiseq><gui>System Monitor</gui><gui>Preferences</gui></guiseq>."
+msgstr "Kliknite na <guiseq><gui>Monitor systému</gui><gui>Nastavenia</gui></guiseq>."
+
+#. (itstool) path: item/p
+#: C/process-columns.page:32 C/solaris-mode.page:44
+#: C/process-identify-hog.page:40 C/memory-map-use.page:53 C/mem-check.page:83
+msgid "Click the <gui>Processes</gui> tab."
+msgstr "Kliknite na záložku <gui>Procesy</gui>."
+
+#. (itstool) path: item/p
+#: C/process-columns.page:33
+msgid "Select the desired headings in the <gui>Information Fields</gui> list."
+msgstr "Vyberte požadované nadpisy v zozname <gui>Polia s informáciami</gui>."
+
+#. (itstool) path: page/p
+#: C/process-columns.page:37
+msgid ""
+"For each process listed in the <gui>Processes</gui> tab, <app>System "
+"Monitor</app> provides information in a number of categories. For detailed "
+"descriptions of what the columns mean, check the <link "
+"href=\"man:ps\"><cmd>ps</cmd> man page</link>."
+msgstr "Pre každý proces uvedený v záložke <gui>Procesy</gui> poskytuje <app>Monitor systému</app> informácie v niekoľkých kategóriách. Podrobné popisy toho, čo stĺpce znamenajú, nájdete na stránke <link href=\"man:ps\"><cmd>ps</cmd> man page</link>."
+
+#. (itstool) path: info/desc
+#: C/process-update-speed.page:22
+msgid ""
+"Refresh the information shown in the System Monitor with a longer or shorter "
+"interval."
+msgstr "Obnovte informácie zobrazené v Monitore systému s dlhším alebo kratším intervalom."
+
+#. (itstool) path: page/title
+#: C/process-update-speed.page:26
+msgid "Make the information update faster or slower"
+msgstr "Zrýchliť alebo spomaliť aktualizáciu informácií"
+
+#. (itstool) path: page/p
+#: C/process-update-speed.page:35
+msgid "To change the information refresh speed:"
+msgstr "Aby ste zmenili rýchlosť obnovy informácií:"
+
+#. (itstool) path: item/p
+#: C/process-update-speed.page:41
+msgid ""
+"Click the desired tab (<gui>Processes</gui>, <gui>Resources</gui> or "
+"<gui>File Systems</gui>)."
+msgstr "Kliknite na požadovanú záložku (<gui>Procesy</gui>, <gui>Prostriedky</gui> alebo <gui>Súborové systémy</gui>)."
+
+#. (itstool) path: item/p
+#: C/process-update-speed.page:44 C/mem-check.page:72
+msgid "Enter a value for <gui>Update interval in seconds</gui>."
+msgstr "Zadajte hodnotu pre <gui>Interval aktualizácie v sekundách</gui>."
+
+#. (itstool) path: note/p
+#: C/process-update-speed.page:48
+msgid ""
+"Setting the <gui>Update interval</gui> to a lower value will cause "
+"<gui>System Monitor</gui> itself to use more of the CPU."
+msgstr "Nastavenie <gui>Intervalu aktualizácie</gui> na nižšiu hodnotu spôsobí, že samotný <gui>Monitor systému</gui> bude využívať viac procesora (CPU)."
+
+#. (itstool) path: info/desc
+#: C/cpu-multicore.page:16
+msgid ""
+"Computers with more processors find it easier to run many programs at the "
+"same time."
+msgstr ""
+"Počítače s viacerými procesormi majú jednoduchšie spúšťanie mnohých "
+"programov súčasne."
+
+#. (itstool) path: page/title
+#: C/cpu-multicore.page:19
+msgid "Why do I have more than one processor?"
+msgstr "Prečo mám viac ako jeden procesor?"
+
+#. (itstool) path: page/p
+#: C/cpu-multicore.page:21
+msgid ""
+"Many computers have more than one processor (CPU). These are sometimes "
+"referred to as multi-core systems."
+msgstr ""
+"Mnohé počítače majú viac ako jeden procesor (CPU). Tieto sa niekedy nazývajú "
+"systémy s viacerými jadrami."
+
+#. (itstool) path: page/p
+#: C/cpu-multicore.page:23
+msgid ""
+"The workload of running all of the programs on your computer is shared "
+"between the processors. The more processors you have, the more the work can "
+"be shared out. This reduces the load on each processor, which can help make "
+"the computer run faster."
+msgstr ""
+"Pracovná záťaž spúšťania všetkých programov vo vašom počítači je rozdelená "
+"medzi procesory. Čím viac procesorov máte, tým viac sa práca môže rozdeliť. "
+"To znižuje zaťaženie každého procesora, čo môže pomôcť urýchliť chod "
+"počítača."
+
+#. (itstool) path: page/p
+#: C/cpu-multicore.page:25
+msgid ""
+"The computer automatically decides how best to share the work between "
+"processors; you don't need to do this yourself."
+msgstr ""
+"Počítač automaticky rozhoduje, ako najlepšie rozdeliť prácu medzi procesory; "
+"nemusíte to robiť sami."
+
+#. (itstool) path: info/desc
+#: C/process-many.page:16
+msgid "Lots of system processes run automatically in the background."
+msgstr "Mnoho systémových procesov beží automaticky na pozadí."
+
+#. (itstool) path: page/title
+#: C/process-many.page:19
+msgid "Why are there processes listed that I did not start?"
+msgstr "Prečo sú v zozname uvedené procesy, ktoré som nespustil?"
+
+#. (itstool) path: page/p
+#: C/process-many.page:21
+msgid ""
+"There are usually lots of processes listed under the <gui>Processes</gui> "
+"tab. Only a few of these will be programs that you started yourself. The "
+"others are mostly processes that are needed by the operating system to make "
+"the computer run correctly. These are started automatically when you log in, "
+"and typically run quietly in the background."
+msgstr ""
+"Zvyčajne je pod záložkou <gui>Procesy</gui> uvedených veľa procesov. Len "
+"niekoľko z nich budú programy, ktoré ste spustili vy sami. Ostatné sú "
+"väčšinou procesy potrebné operačným systémom na správny chod počítača. Tieto "
+"sa spúšťajú automaticky pri prihlásení a zvyčajne bežia ticho na pozadí."
+
+#. (itstool) path: info/desc
+#: C/process-priority-change.page:19
+msgid ""
+"Decide whether a process should get a bigger or smaller share of the "
+"processor's time."
+msgstr ""
+"Rozhodnite, či by mal proces získať väčšiu alebo menšiu časovú kvótu "
+"procesora."
+
+#. (itstool) path: page/title
+#: C/process-priority-change.page:22
+msgid "Change the priority of a process"
+msgstr "Zmeniť prioritu procesu"
+
+#. (itstool) path: page/p
+#: C/process-priority-change.page:24
+msgid ""
+"You can tell the computer that certain processes should have a higher "
+"priority than others, and so should be given a bigger share of the available "
+"computing time. This can make them run faster, but only in certain cases. "
+"You can also give a process a <em>lower</em> priority if you think it is "
+"taking up too much processing power."
+msgstr ""
+"Môžete počítaču povedať, že určité procesy by mali mať vyššiu prioritu ako "
+"ostatné, a preto by im mala byť pridelená väčšia časová kvóta dostupného "
+"výpočtového času. To môže spôsobiť, že budú bežať rýchlejšie, ale len v "
+"určitých prípadoch. Procesu môžete tiež priradiť <em>nižšiu</em> prioritu, "
+"ak si myslíte, že zaberá príliš veľa výpočtového výkonu."
+
+#. (itstool) path: item/p
+#: C/process-priority-change.page:27
+msgid ""
+"Go to the <gui>Processes</gui> tab and click on the process you want to have "
+"a different priority."
+msgstr ""
+"Prejdite na záložku <gui>Procesy</gui> a kliknite na proces, ktorý má mať "
+"inú prioritu."
+
+#. (itstool) path: item/p
+#: C/process-priority-change.page:28
+msgid ""
+"Right-click the process, and use the <gui>Change Priority</gui> menu to "
+"assign the process a higher or lower priority."
+msgstr ""
+"Kliknite pravým tlačidlom myši na proces a pomocou ponuky <gui>Zmeniť "
+"prioritu</gui> pridelite procesu vyššiu alebo nižšiu prioritu."
+
+#. (itstool) path: page/p
+#: C/process-priority-change.page:31
+msgid ""
+"There is typically little need to change process priorities manually. The "
+"computer will usually do a good job of managing them itself. (The system for "
+"managing the priority of processes is called <link xref=\"process-priority-"
+"what\">nice</link>.)"
+msgstr ""
+"Zvyčajne nie je potreba meniť priority procesov manuálne. Počítač ich "
+"zvyčajne dobre riadi sám. (Systém na riadenie priorít procesov sa nazýva "
+"<link xref=\"process-priority-what\">nice</link>.)"
+
+#. (itstool) path: section/title
+#: C/process-priority-change.page:35
+msgid "Does higher priority make a process run faster?"
+msgstr "Zvyšuje vyššia priorita rýchlosť behu procesu?"
+
+#. (itstool) path: section/p
+#: C/process-priority-change.page:37
+msgid ""
+"The computer shares its processing time between all of the running "
+"processes. This is normally shared intelligently, so programs that are doing "
+"more work automatically get a bigger share of the resources. Most of the "
+"time, processes will get as much processing time as they need, and so will "
+"already be running as fast as possible. Changing their priority won't make a "
+"difference."
+msgstr ""
+"Počítač zdieľa svoj čas spracovania medzi všetkými bežiacimi procesmi. Toto "
+"sa zvyčajne robí inteligentne, takže programy, ktoré vykonávajú viac práce, "
+"automaticky dostanú väčšiu časť zdrojov. Väčšinu času procesy dostanú toľko "
+"času spracovania, koľko potrebujú, a preto už budú bežať tak rýchlo, ako je "
+"možné. Zmena ich priority nič nezmení."
+
+#. (itstool) path: section/p
+#: C/process-priority-change.page:39
+msgid ""
+"If your computer is running several computationally-intensive programs at "
+"once, however, its processing time may be \"over-subscribed\" (that is, the "
+"<link xref=\"process-identify-hog\">processor's full capacity</link> will be "
+"in use). You may notice that other programs run slower than usual because "
+"there is not enough processing time to share between all of them."
+msgstr ""
+"Ak však váš počítač spúšťa niekoľko výpočtovo náročných programov súčasne, "
+"jeho čas spracovania môže byť „preťažený\" (to znamená, že <link "
+"xref=\"process-identify-hog\">plná kapacita procesora</link> bude využitá). "
+"Môžete si všimnúť, že iné programy bežia pomalšie ako obvykle, pretože nie "
+"je dostatok času spracovania na rozdelenie medzi všetky z nich."
+
+#. (itstool) path: section/p
+#: C/process-priority-change.page:41
+msgid ""
+"In this case, changing the priority of processes can be helpful. You could "
+"lower the priority of one of the computationally-intensive processes to free "
+"up more processing time for other programs. Alternatively, you could "
+"increase the priority of a process that is more important to you, and that "
+"you want to run faster."
+msgstr ""
+"V takom prípade môže byť zmena priorít procesov užitočná. Môžete znížiť "
+"prioritu jedného z výpočtovo náročných procesov, aby ste uvoľnili viac času "
+"spracovania pre iné programy. Prípadne môžete zvýšiť prioritu procesu, ktorý "
+"je pre vás dôležitejší a ktorý chcete spustiť rýchlejšie."
+
+#. (itstool) path: info/desc
+#: C/commandline.page:21
+msgid ""
+"Information in System Monitor can also be found using command line tools."
+msgstr "Informácie v Monitore systému možno nájsť aj pomocou príkazových nástrojov."
+
+#. (itstool) path: page/title
+#: C/commandline.page:25
+msgid "Get the same information from the command line"
+msgstr "Získať rovnaké informácie z príkazového riadku"
+
+#. (itstool) path: page/p
+#: C/commandline.page:33
+msgid ""
+"Most of the information displayed by System Monitor can also be obtained "
+"using these command line tools."
+msgstr "Väčšinu informácií zobrazených v Monitore systému možno získať aj pomocou týchto nástrojov príkazového riadku."
+
+#. (itstool) path: td/p
+#: C/commandline.page:39
+msgid "<cmd>top</cmd>"
+msgstr "<cmd>top</cmd>"
+
+#. (itstool) path: td/p
+#: C/commandline.page:40
+msgid ""
+"provides a continually updated list of running processes, and allows you to "
+"manipulate them."
+msgstr ""
+"poskytuje neustále aktualizovaný zoznam bežiacich procesov a umožňuje s nimi "
+"manipulovať."
+
+#. (itstool) path: td/p
+#: C/commandline.page:45
+msgid "<cmd>lsof</cmd>"
+msgstr "<cmd>lsof</cmd>"
+
+#. (itstool) path: td/p
+#: C/commandline.page:46
+msgid "provides a list of open files and the processes that opened them."
+msgstr "poskytuje zoznam otvorených súborov a procesov, ktoré ich otvorili."
+
+#. (itstool) path: td/p
+#: C/commandline.page:51
+msgid "<cmd>free -m</cmd>"
+msgstr "<cmd>free -m</cmd>"
+
+#. (itstool) path: td/p
+#: C/commandline.page:52
+msgid "shows you how much memory is available."
+msgstr "zobrazí vám, koľko pamäte je k dispozícii."
+
+#. (itstool) path: td/p
+#: C/commandline.page:56
+msgid "<cmd>vmstat</cmd>"
+msgstr "<cmd>vmstat</cmd>"
+
+#. (itstool) path: td/p
+#: C/commandline.page:57
+msgid "provides information about current virtual memory use."
+msgstr "poskytuje informácie o aktuálnom využití virtuálnej pamäte."
+
+#. (itstool) path: td/p
+#: C/commandline.page:61
+msgid "<cmd>df -h</cmd>"
+msgstr "<cmd>df -h</cmd>"
+
+#. (itstool) path: td/p
+#: C/commandline.page:62
+msgid "displays available disk space on mounted filesystems."
+msgstr ""
+"zobrazuje dostupný priestor na disku v pripojených súborových systémoch."
+
+#. (itstool) path: td/p
+#: C/commandline.page:66
+msgid "<cmd>pmap</cmd>"
+msgstr "<cmd>pmap</cmd>"
+
+#. (itstool) path: td/p
+#: C/commandline.page:67
+msgid "displays the memory map of a process."
+msgstr "zobrazuje mapu pamäte procesu."
+
+#. (itstool) path: info/desc
+#: C/mem-swap.page:23
+msgid ""
+"Swap memory allows your computer to run more applications at the same time "
+"than will fit into the system memory (RAM)."
+msgstr ""
+"Pamäť swap umožňuje vášmu počítaču spúšťať viac aplikácií súčasne, než sa "
+"zmestí do systémovej pamäte (RAM)."
+
+#. (itstool) path: page/title
+#: C/mem-swap.page:27
+msgid "What is \"swap\" memory?"
+msgstr "Čo je to pamäť „swap\"?"
+
+#. (itstool) path: page/p
+#: C/mem-swap.page:35
+msgid ""
+"Swap memory or <em>swap space</em> is the on-disk component of the virtual "
+"memory system. It is pre-configured as a <em>swap partition</em> or a "
+"<em>swap file</em> when Linux is first installed, but can also be added "
+"later."
+msgstr ""
+"Pamäť swap alebo <em>priestor na výmenu (swap space)</em> je zložka "
+"virtuálneho pamäťového systému uložená na disku. Pri prvej inštalácii Linuxu "
+"je prednastavená ako <em>oddiel swap</em> alebo <em>súbor swap</em>, ale "
+"môže byť pridaný aj neskôr."
+
+#. (itstool) path: note/p
+#: C/mem-swap.page:41
+msgid ""
+"Disk access is <em>very</em> slow compared to memory access. The system runs "
+"more slowly if there is excessive swapping, or <em>thrashing</em>, when the "
+"system is unable to find enough free memory. In this situation the only "
+"solution is to add more RAM."
+msgstr ""
+"Prístup k disku je v porovnaní s prístupom do pamäte <em>veľmi</em> pomalý. "
+"Systém beží pomalšie, ak dochádza k nadmernému prepisovaniu (swapping), "
+"alebo <em>thrashingu</em>, keď systém nedokáže nájsť dostatok voľnej pamäte. "
+"V takejto situácii je jediným riešením pridať viac RAM."
+
+#. (itstool) path: page/p
+#: C/mem-swap.page:47
+msgid ""
+"To see whether swapping, or <em>paging</em>, has become a performance issue:"
+msgstr ""
+"Aby ste zistili, či sa prepisovanie (swapping), alebo <em>stránkovanie</em>, "
+"stalo problémom výkonu:"
+
+#. (itstool) path: item/p
+#: C/mem-swap.page:52 C/net-bits.page:41 C/mem-check.page:45
+#: C/mem-check.page:69 C/net-check.page:38
+msgid "Click the <gui>Resources</gui> tab."
+msgstr "Kliknite na záložku <gui>Prostriedky</gui>."
+
+#. (itstool) path: item/p
+#: C/mem-swap.page:55
+msgid ""
+"The <gui>Memory and Swap History</gui> graph shows memory and swap use as "
+"percentages."
+msgstr ""
+"Graf <gui>Pamäť a história swapu</gui> zobrazuje využitie pamäte a swapu v "
+"percentách."
+
+#. (itstool) path: info/desc
+#: C/solaris-mode.page:22
+msgid "Use Solaris mode to reflect the number of CPUs."
+msgstr "Použite režim Solaris na zobrazenie počtu CPU."
+
+#. (itstool) path: page/title
+#: C/solaris-mode.page:25
+msgid "What is Solaris mode?"
+msgstr "Čo je to režim Solaris?"
+
+#. (itstool) path: page/p
+#: C/solaris-mode.page:33
+msgid ""
+"In a system that has multiple CPUs or <link xref=\"cpu-multicore\">cores</"
+"link>, processes can use more than one at the same time. It is possible for "
+"the <gui>% CPU</gui> column to display values that total greater than 100% "
+"(i.e. 400% in a 4-CPU system). <gui>Solaris mode</gui> divides the <gui>% "
+"CPU</gui> for each process by the number of CPUs in the system so that the "
+"total will be 100%."
+msgstr ""
+"Systém s viacerými CPU alebo <link xref=\"cpu-multicore\">jadrami</link> "
+"umožňuje procesom používať viac ako jedno jadro súčasne. Je možné, že stĺpec "
+"<gui>% CPU</gui> zobrazí hodnoty, ktorých súčet presahuje 100 % (napr. 400 % "
+"v systéme so 4 CPU). Režim <gui>Solaris</gui> delí <gui>% CPU</gui> pre "
+"každý proces počtom CPU v systéme tak, aby celkový súčet bol 100 %."
+
+#. (itstool) path: page/p
+#: C/solaris-mode.page:40
+msgid "To display the <gui>% CPU</gui> in <gui>Solaris mode</gui>:"
+msgstr "Aby ste zobrazili <gui>% CPU</gui> v režime <gui>Solaris</gui>:"
+
+#. (itstool) path: item/p
+#: C/solaris-mode.page:43
+msgid "Click <gui>Preferences</gui> in the app menu."
+msgstr "Kliknite na <gui>Nastavenia</gui> v ponuke aplikácie."
+
+#. (itstool) path: item/p
+#: C/solaris-mode.page:45
+msgid "Select <gui>Divide CPU Usage by CPU Count</gui>."
+msgstr "Vyberte možnosť <gui>Vydeliť využitie procesora počtom procesorov</gui>."
+
+#. (itstool) path: note/p
+#: C/solaris-mode.page:48
+msgid ""
+"The term <gui>Solaris mode</gui> derives from Sun's UNIX, compared to the "
+"Linux default of IRIX mode, named for SGI's UNIX."
+msgstr ""
+"Termín <gui>režim Solaris</gui> pochádza z UNIXu spoločnosti Sun v porovnaní "
+"s predvoleným režimom IRIX v Linuxe, pomenovaným podľa UNIXu spoločnosti SGI."
+
+#. (itstool) path: info/desc
+#: C/process-priority-what.page:22
+msgid "The <em>nice</em> value of a process is used to adjust its priority."
+msgstr "Hodnota <em>nice</em> procesu sa používa na úpravu jeho priority."
+
+#. (itstool) path: page/title
+#: C/process-priority-what.page:25
+msgid "What is the <em>nice</em> value of a process?"
+msgstr "Čo je to hodnota <em>nice</em> procesu?"
+
+#. (itstool) path: page/p
+#: C/process-priority-what.page:27
+msgid ""
+"The priority of a process determines the share of time the process is "
+"alotted on a system's one or more processors (CPUs or cores). A <em>nice</"
+"em> process, or one with a higher nice value, concedes priority to other "
+"processes. Adjusting the nice value will increase or decrease the scheduling "
+"priority."
+msgstr ""
+"Priorita procesu určuje časovú kvótu, ktorú proces dostane na jednom alebo "
+"viacerých procesoroch systému (CPU alebo jadrách). Proces <em>nice</em>, "
+"alebo jeden s vyššou hodnotou nice, ustupuje v prioritite iným procesom. "
+"Úpravou hodnoty nice sa zvýši alebo zníži plánovacia priorita."
+
+#. (itstool) path: page/p
+#: C/process-priority-what.page:32
+msgid ""
+"The lower the nice value, the higher the priority of the process. The nice "
+"value ranges from -20 (low nice, higher priority) to 20 (lower priority). "
+"The default value of nice is usually 0."
+msgstr ""
+"Čím nižšia je hodnota nice, tým vyššia je priorita procesu. Hodnota nice sa "
+"pohybuje od -20 (nízka nice, vyššia priorita) do 20 (nižšia priorita). "
+"Predvolená hodnota nice je zvyčajne 0."
+
+#. (itstool) path: info/desc
+#: C/process-files.page:16
+msgid "View files being accessed by processes."
+msgstr "Zobraziť súbory, ktoré sú prístupné procesmi."
+
+#. (itstool) path: page/title
+#: C/process-files.page:19
+msgid "List which files a process has open"
+msgstr "Vypísať, ktoré súbory má proces otvorené"
+
+#. (itstool) path: page/p
+#: C/process-files.page:21
+msgid ""
+"Processes sometimes need to keep files open. They could be files that you "
+"are viewing or editing, or temporary or system files that the process needs "
+"to work properly."
+msgstr ""
+"Procesy niekedy potrebujú mať súbory otvorené. Môžu ísť o súbory, ktoré "
+"prehliadate alebo upravujete, alebo dočasné alebo systémové súbory, ktoré "
+"proces potrebuje na správne fungovanie."
+
+#. (itstool) path: page/p
+#: C/process-files.page:23
+msgid "To see which files a process has open:"
+msgstr "Aby ste videli, ktoré súbory má proces otvorené:"
+
+#. (itstool) path: item/p
+#: C/process-files.page:25
+msgid ""
+"Find the process in the <gui>Processes</gui> tab and click once to select it."
+msgstr ""
+"Nájdite proces v záložke <gui>Procesy</gui> a kliknite raz, aby ste ho "
+"vybrali."
+
+#. (itstool) path: item/p
+#: C/process-files.page:26
+msgid "Right-click the process and select <gui>Open Files</gui>."
+msgstr ""
+"Kliknite pravým tlačidlom myši na proces a vyberte <gui>Otvorené súbory</"
+"gui>."
+
+#. (itstool) path: page/p
+#: C/process-files.page:29
+msgid ""
+"In the list of open files that appears, you might find some special files "
+"called <em>sockets</em>. These are actually a way for processes to "
+"communicate with one another, and are not normal files that you can view or "
+"edit."
+msgstr ""
+"V zozname otvorených súborov, ktorý sa zobrazí, môžete nájsť niektoré "
+"špeciálne súbory nazývané <em>sockety</em>. Tieto slúžia procesom na "
+"komunikáciu navzájom a nie sú bežné súbory, ktoré by ste mohli prehliadať "
+"alebo upravovať."
+
+#. (itstool) path: info/desc
+#: C/process-identify-hog.page:22
+msgid ""
+"Sort the list of processes by <gui>% CPU</gui> to see which application is "
+"using up the computer's resources."
+msgstr ""
+"Zoradiť zoznam procesov podľa <gui>% CPU</gui>, aby ste videli, ktorá "
+"aplikácia využíva zdroje počítača."
+
+#. (itstool) path: page/title
+#: C/process-identify-hog.page:26
+msgid "Which program is making the computer run slowly?"
+msgstr "Ktorý program spôsobuje pomalý chod počítača?"
+
+#. (itstool) path: page/p
+#: C/process-identify-hog.page:35
+msgid ""
+"A program that is using more than its share of the CPU may slow down the "
+"whole computer. To find which process could be doing this:"
+msgstr ""
+"Program, ktorý využíva viac ako svoju časť procesora (CPU), môže spomaliť "
+"celý počítač. Na nájdenie procesu, ktorý to spôsobuje:"
+
+#. (itstool) path: item/p
+#: C/process-identify-hog.page:43
+msgid ""
+"Click the <gui>% CPU</gui> column header to sort the processes according to "
+"CPU use."
+msgstr ""
+"Kliknite na hlavičku stĺpca <gui>% CPU</gui>, aby ste zoradili procesy podľa "
+"využitia CPU."
+
+#. (itstool) path: note/p
+#: C/process-identify-hog.page:46
+msgid ""
+"The arrow in the column header shows the sort direction; click again to "
+"reverse it. The arrow should point up."
+msgstr ""
+"Šípka v hlavičke stĺpca ukazuje smer zoradenia; kliknutím znova ju obráťte. "
+"Šípka by mala smerovať nahor."
+
+#. (itstool) path: page/p
+#: C/process-identify-hog.page:52
+msgid ""
+"The processes at the top of the list are using the highest percentage CPU. "
+"Once you identify which one might be using more resources than it should, "
+"you can decide whether to close the program itself, or close other programs "
+"to try to reduce the CPU load."
+msgstr ""
+"Procesy na vrchole zoznamu využívajú najvyššie percento CPU. Keď raz "
+"identifikujete, ktorý z nich môže využívať viac zdrojov, než by mal, môžete "
+"sa rozhodnúť, či program sám uzavrieť, alebo zavrieť iné programy a skúsiť "
+"znížiť záťaž procesora."
+
+#. (itstool) path: note/p
+#: C/process-identify-hog.page:58
+msgid ""
+"A process that has hung or crashed might use 100% CPU. If this happens you "
+"may need to <link xref=\"process-kill\">kill</link> the process."
+msgstr ""
+"Proces, ktorý zavesil alebo sa zrútil, môže využívať 100 % CPU. Ak sa to "
+"stane, možno budete musieť proces <link xref=\"process-kill\">vynútiť "
+"ukončiť (kill)</link>."
+
+#. (itstool) path: info/desc
+#: C/units.page:22
+msgid "Units of measure for memory and disk space"
+msgstr "Jednotky merania pre pamäť a priestor na disku"
+
+#. (itstool) path: page/title
+#: C/units.page:25
+msgid "Is GiB the same as GB (gigabyte)?"
+msgstr "Je GiB to isté ako GB (gigabajt)?"
+
+#. (itstool) path: page/p
+#: C/units.page:32
+msgid ""
+"The memory and disk space statistics are displayed using <em>IEC binary "
+"prefixes</em>, KiB, MiB, GiB, TiB (for kibi, mebi, gibi and tebi). These are "
+"intended to distinguish binary reporting of sizes used in System Monitor "
+"(multiples of 1024) from decimal sizes (multiples of 1000) commonly used, "
+"for instance, in packaging of hard disks."
+msgstr "Štatistiky pamäte a priestoru na disku sa zobrazujú pomocou <em>binárnych predpon IEC</em>, KiB, MiB, GiB, TiB (pre kibi, mebi, gibi a tebi). Tieto majú za cieľ odlíšiť binárne hlásenie veľkostí používaných v Monitore systému (násobky 1024) od desiatkových veľkostí (násobky 1000), ktoré sa bežne používajú, napríklad pri balení pevných diskov."
+
+#. (itstool) path: page/p
+#: C/units.page:38
+msgid "Typical binary units:"
+msgstr "Bežné binárne jednotky:"
+
+#. (itstool) path: item/p
+#: C/units.page:40
+msgid "1 KiB = 1024 bytes"
+msgstr "1 KiB = 1024 bajtov"
+
+#. (itstool) path: item/p
+#: C/units.page:41
+msgid "1 MiB = 1048576 bytes"
+msgstr "1 MiB = 1048576 bajtov"
+
+#. (itstool) path: item/p
+#: C/units.page:42
+msgid "1 GiB = 1073741842 bytes"
+msgstr "1 GiB = 1073741842 bajtov"
+
+#. (itstool) path: page/p
+#: C/units.page:45
+msgid ""
+"An external hard drive, advertised as 1.0 TB (terabytes), would display as "
+"0.909 TiB (tebibytes)."
+msgstr ""
+"Externý pevný disk inzerovaný ako 1,0 TB (terabajty) by sa zobrazil ako "
+"0,909 TiB (tebibajty)."
+
+#. (itstool) path: info/desc
+#: C/cpu-check.page:20
+msgid ""
+"The amount of CPU being used tells you how much work the computer is trying "
+"to do."
+msgstr ""
+"Množstvo využívaného procesora vám hovorí, koľko práce sa počítač snaží "
+"vykonať."
+
+#. (itstool) path: page/title
+#: C/cpu-check.page:23
+msgid "Check how much processor (CPU) capacity is being used"
+msgstr "Skontrolovať, koľko kapacity procesora (CPU) sa využíva"
+
+#. (itstool) path: page/p
+#: C/cpu-check.page:25
+msgid ""
+"To check how much of your computer's processor is currently being used, go "
+"to the <gui>Resources</gui> tab and look at the <gui>CPU History</gui> "
+"chart. This tells you how much work the computer is currently doing."
+msgstr "Aby ste skontrolovali, koľko procesora vášho počítača sa v súčasnosti využíva, prejdite na záložku <gui>Prostriedky</gui> a pozrite si graf <gui>História CPU</gui>. Tento vám hovorí, koľko práce počítač v súčasnosti vykonáva."
+
+#. (itstool) path: page/p
+#: C/cpu-check.page:27
+msgid ""
+"Many computers have more than one processor (sometimes called <em>multi-"
+"core</em> systems). Each processor is shown separately on the chart. If you "
+"want, you can change the color used for each processor by clicking one of "
+"the colored blocks below the chart."
+msgstr ""
+"Mnohé počítače majú viac ako jeden procesor (niekedy nazývané systémy s "
+"<em>viacjadrovým</em> spracovaním). Každý procesor je na grafe zobrazený "
+"samostatne. Ak chcete, môžete zmeniť farbu použitú pre každý procesor "
+"kliknutím na jednu z farebných blokov pod grafom."
+
+#. (itstool) path: page/p
+#: C/cpu-check.page:29
+msgid ""
+"You can also change how rapidly the chart is updated (the update interval), "
+"and how the lines for each processor are displayed (e.g. as a stacked area "
+"chart). Change the relevant options by clicking <gui>System Monitor</gui>, "
+"then select <gui>Preferences</gui>, and then the <gui>Resources</gui> tab."
+msgstr "Môžete tiež zmeniť, ako rýchlo sa graf aktualizuje (interval aktualizácie), a ako sa čiary pre každý procesor zobrazujú (napr. ako vrstvený plošný graf). Zmeňte príslušné možnosti kliknutím na <gui>Monitor systému</gui>, potom vyberte <gui>Nastavenia</gui> a následne záložku <gui>Prostriedky</gui>."
+
+#. (itstool) path: info/desc
+#: C/net-bits.page:22
+msgid "Choose the units to display your network speed."
+msgstr "Vyberte jednotky pre zobrazenie rýchlosti siete."
+
+#. (itstool) path: page/title
+#: C/net-bits.page:25
+msgid "Show the network speed in bits instead of bytes per second"
+msgstr "Zobraziť rýchlosť siete v bitoch namiesto bajtov za sekundu"
+
+#. (itstool) path: page/p
+#: C/net-bits.page:32
+msgid ""
+"Network speed is often shown in bits per second, rather than bytes per "
+"second. This is called the <em>bit rate</em>, or <em>data rate</em>."
+msgstr ""
+"Rýchlosť siete sa často zobrazuje v bitoch za sekundu namiesto bajtov za "
+"sekundu. Toto sa nazýva <em>bitová rýchlosť</em>, alebo <em>dátová rýchlosť</"
+"em>."
+
+#. (itstool) path: page/p
+#: C/net-bits.page:35
+msgid "To display the network speed in bits:"
+msgstr "Aby ste zobrazili rýchlosť siete v bitoch:"
+
+#. (itstool) path: item/p
+#: C/net-bits.page:42
+msgid "Select <gui>Show network speed in bits</gui>."
+msgstr "Vyberte možnosť <gui>Zobraziť rýchlosť siete v bitoch</gui>."
+
+#. (itstool) path: info/desc
+#: C/fs-device.page:18
+msgid "Each device corresponds to a <em>partition</em> on a hard disk."
+msgstr "Každé zariadenie zodpovedá <em>oddielu</em> na pevnom disku."
+
+#. (itstool) path: page/title
+#: C/fs-device.page:21
+msgid "What are the different devices in the File Systems tab?"
+msgstr "Čo sú to rôzne zariadenia v záložke Systémy súborov?"
+
+#. (itstool) path: page/p
+#: C/fs-device.page:23
+msgid ""
+"Each device listed under the <gui>File Systems</gui> tab is a storage disk "
+"(like a hard drive or USB memory stick), or a disk partition. For each "
+"device, you can see what its total capacity is, how much of its capacity has "
+"been used, and some technical information about what <link xref=\"fs-"
+"info\">type of filesystem it is</link> and <link xref=\"fs-info\">where it "
+"is \"mounted\"</link>."
+msgstr "Každé zariadenie uvedené pod záložkou <gui>Súborové systémy</gui> je úložný disk (ako pevný disk alebo USB kľúč) alebo oddiel disku. Pre každé zariadenie môžete vidieť, aká je jeho celková kapacita, koľko z nej bolo použité a niektoré technické informácie o tom, <link xref=\"fs-info\">aký typ súborového systému</link> používa a <link xref=\"fs-info\">kde je „pripojený\"</link>."
+
+#. (itstool) path: page/p
+#: C/fs-device.page:25
+msgid ""
+"The disk space on a single physical hard disk can be split up into multiple "
+"chunks, called <em>partitions</em>, each of which can be used as if it were "
+"a separate disk. If your hard disk has been partitioned (perhaps by you or "
+"the computer manufacturer), each partition will be listed separately in the "
+"File Systems list."
+msgstr ""
+"Priestor na disku jedného fyzického pevného disku môže byť rozdelený na "
+"viacero častí nazývaných <em>oddiele</em>, z ktorých každý možno používať "
+"ako samostatný disk. Ak bol váš pevný disk rozdelený na oddiely (možno vy "
+"alebo výrobca počítača), každý oddiel bude uvedený v zozname Systémy súborov "
+"samostatne."
+
+#. (itstool) path: note/p
+#: C/fs-device.page:28
+msgid ""
+"You can manage disks and partitions and see more detailed disk information "
+"with the <app>Disks</app> application."
+msgstr ""
+"Môžete spravovať disky a oddiely a vidieť podrobnejšie informácie o disku "
+"pomocou aplikácie <app>Disks</app>."
+
+#. (itstool) path: info/desc
+#: C/fs-diskusage.page:18
+msgid ""
+"The <gui>File Systems</gui> tab shows how much space is being used on each "
+"hard disk."
+msgstr "Záložka <gui>Súborové systémy</gui> zobrazuje, koľko miesta sa využíva na každom pevnom disku."
+
+#. (itstool) path: page/title
+#: C/fs-diskusage.page:21
+msgid "Check how much disk space is being used"
+msgstr "Skontrolovať, koľko priestoru na disku sa využíva"
+
+#. (itstool) path: page/p
+#: C/fs-diskusage.page:23
+msgid ""
+"To check how much space is available on a disk, go to the <gui>File Systems</"
+"gui> tab and look at the <gui>Used</gui> and <gui>Available</gui> columns."
+msgstr "Aby ste skontrolovali, koľko miesta je k dispozícii na disku, prejdite na záložku <gui>Súborové systémy</gui> a pozrite si stĺpce <gui>Použité</gui> a <gui>Dostupné</gui>."
+
+#. (itstool) path: page/p
+#: C/fs-diskusage.page:25
+msgid ""
+"If several devices are shown, and you are looking for the one that has your "
+"Home folder on it, look for the disk that has <file>/</file> or <file>/home</"
+"file> listed under <gui>Directory</gui>. This is usually (but not always) "
+"the disk where your personal files are stored."
+msgstr "Ak sa zobrazuje viacero zariadení a hľadáte to, ktoré obsahuje váš domovský priečinok, \nnájdite disk, ktorý má uvedené <file>/</file> alebo <file>/home</file> v stĺpci <gui>Adresár</gui>. \nToto je zvyčajne (ale nie vždy) disk, na ktorom sú uložené tvoje osobné súbory."
+
+#. (itstool) path: section/title
+#: C/fs-diskusage.page:29
+msgid "Freeing-up disk space"
+msgstr "Uvoľnenie priestoru na disku"
+
+#. (itstool) path: section/p
+#: C/fs-diskusage.page:31
+msgid ""
+"If you don't have much disk space left, there are a few things you can do to "
+"try and free up some space."
+msgstr ""
+"Ak vám nezostalo veľa miesta na disku, existuje niekoľko vecí, ktoré môžete "
+"urobiť, aby ste sa pokúsili uvoľniť miesto."
+
+#. (itstool) path: section/p
+#: C/fs-diskusage.page:33
+msgid ""
+"One is to delete unwanted files manually. You can use the <app>Disk Usage "
+"Analyzer</app> application to tell you which files and folders are taking up "
+"the most space. After deleting some files, you should then empty the "
+"<gui>Trash</gui> to make sure they are fully removed from the computer."
+msgstr ""
+"Jednou možnosťou je manuálne vymazať nežiaduce súbory. Môžete použiť "
+"aplikáciu <app>Disk Usage Analyzer</app>, ktorá vám povie, ktoré súbory a "
+"priečky zaberajú najviac miesta. Po zmazaní niektorých súborov by ste mali "
+"vyprázdniť <gui>Kôš</gui>, aby ste sa uistili, že boli úplne odstránené z "
+"počítača."
+
+#. (itstool) path: section/p
+#: C/fs-diskusage.page:35
+msgid ""
+"You can also remove temporary files in various applications. For example, "
+"web browsers and software managers often keep sizeable temporary files "
+"around. (How you remove them depends on the application.)"
+msgstr ""
+"Môžete tiež odstrániť dočasné súbory v rôznych aplikáciách. Napríklad webové "
+"prehliadače a správcovia softvéru si často udržiavajú veľké dočasné súbory. "
+"(Ako ich odstránite, závisí od aplikácie.)"
+
+#. (itstool) path: section/p
+#: C/fs-diskusage.page:37
+msgid ""
+"You can also try uninstalling some unwanted applications. Use your usual "
+"software manager to do this."
+msgstr ""
+"Môžete tiež skúsiť odinštalovať niektoré nežiaduce aplikácie. Na toto "
+"použite svoj obvyklý správca softvéru."
+
+#. (itstool) path: section/p
+#: C/fs-diskusage.page:39
+msgid ""
+"Another way of freeing disk space is to \"archive\" old files by moving them "
+"to an external hard disk or online \"cloud\" storage, for example."
+msgstr ""
+"Ďalším spôsobom uvoľnenia miesta na disku je „archivovať\" staré súbory "
+"presunom na externý pevný disk alebo do online úložiska v „oblaku\", "
+"napríklad."
+
+#. (itstool) path: info/desc
+#: C/process-forcequit.page:14
+msgid ""
+"If an application has frozen, you can force it to close by \"killing\" it."
+msgstr ""
+"Ak sa aplikácia zasekla, môžete ju vynútiť ukončiť pomocou príkazu „kill\"."
+
+#. (itstool) path: page/title
+#: C/process-forcequit.page:17
+msgid "Close an application that's not responding"
+msgstr "Zavrieť aplikáciu, ktorá nereaguje"
+
+#. (itstool) path: page/p
+#: C/process-forcequit.page:28
+msgid "Short introductory text..."
+msgstr "Stručný úvodný text..."
+
+#. (itstool) path: item/p
+#: C/process-forcequit.page:31
+msgid "First step..."
+msgstr "Prvý krok..."
+
+#. (itstool) path: item/p
+#: C/process-forcequit.page:32
+msgid "Second step..."
+msgstr "Druhý krok..."
+
+#. (itstool) path: item/p
+#: C/process-forcequit.page:33
+msgid "Third step..."
+msgstr "Tretí krok..."
+
+#. (itstool) path: info/desc
+#: C/memory-map-use.page:24
+msgid "View the memory map of a process."
+msgstr "Zobraziť mapu pamäte procesu."
+
+#. (itstool) path: page/title
+#: C/memory-map-use.page:27
+msgid "Using memory maps"
+msgstr "Používanie máp pamäte"
+
+#. (itstool) path: page/p
+#: C/memory-map-use.page:34
+msgid ""
+"<gui>Virtual memory</gui> is a representation of the combined <gui>physical "
+"memory</gui> and <link xref=\"mem-swap\">swap space</link> in a system. It "
+"enables running processes to access <em>more</em> than the existing physical "
+"memory by <gui>mapping</gui> locations in physical memory to files on disk. "
+"When the system needs more pages of memory than are available, some of the "
+"existing pages will be <em>paged out</em> or written to the swap space."
+msgstr ""
+"<gui>Virtuálna pamäť</gui> je reprezentácia kombinovanej <gui>fyzickej "
+"pamäte</gui> a <link xref=\"mem-swap\">priestoru na výmenu (swap)</link> v "
+"systéme. Umožňuje bežiacim procesom prístup k <em>väčšiemu</em> množstvu, "
+"než je dostupná fyzická pamäť, prostredníctvom <gui>mapovania</gui> lokalít "
+"vo fyzickej pamäti na súbory na disku. Keď systém potrebuje viac stránok "
+"pamäte, než je dostupných, niektoré existujúce stránky budú <em>vypísané</"
+"em> alebo zapísané do priestoru swapu."
+
+#. (itstool) path: page/p
+#: C/memory-map-use.page:42
+msgid ""
+"The <gui>memory map</gui> displays the total virtual memory use of the "
+"process, and can be used to determine the memory cost of running a single or "
+"multiple instances of the program, to ensure the use of the correct shared "
+"libraries, to see the results of adjusting various performance tuning "
+"parameters the program may have, or to diagnose issues such as memory leaks."
+msgstr ""
+"<gui>Mapa pamäte</gui> zobrazuje celkové využitie virtuálnej pamäte procesu "
+"a môže sa použiť na určenie nákladov na spustenie jednej alebo viacerých "
+"inštancií programu, na overenie použitia správnych zdieľaných knižníc, na "
+"zistenie výsledkov úprav rôznych parametrov ladenia výkonu, ktoré program "
+"môže mať, alebo na diagnostiku problémov, ako sú úniky pamäte."
+
+#. (itstool) path: page/p
+#: C/memory-map-use.page:49
+msgid ""
+"To display the <link xref=\"memory-map-what\">memory map</link> of a process:"
+msgstr ""
+"Aby ste zobrazili <link xref=\"memory-map-what\">mapu pamäte</link> procesu:"
+
+#. (itstool) path: item/p
+#: C/memory-map-use.page:54
+msgid "Right click the desired process in the <gui>process list</gui>."
+msgstr ""
+"Kliknite pravým tlačidlom myši na požadovaný proces v zozname <gui>procesov</"
+"gui>."
+
+#. (itstool) path: item/p
+#: C/memory-map-use.page:55
+msgid "Click <gui>Memory Maps</gui>."
+msgstr "Kliknite na <gui>Mapy pamäte</gui>."
+
+#. (itstool) path: section/title
+#: C/memory-map-use.page:59
+msgid "Reading the memory map"
+msgstr "Čítanie mapy pamäte"
+
+#. (itstool) path: item/p
+#: C/memory-map-use.page:63
+msgid "Addresses are displayed in hexadecimal (base 16)."
+msgstr "Adresy sa zobrazujú v hexadecimálnom tvare (základ 16)."
+
+#. (itstool) path: item/p
+#: C/memory-map-use.page:66
+msgid "Sizes are displayed in <link xref=\"units\">IEC binary prefixes</link>."
+msgstr ""
+"Veľkosti sa zobrazujú v <link xref=\"units\">binárnych predponách IEC</link>."
+
+#. (itstool) path: item/p
+#: C/memory-map-use.page:70
+msgid ""
+"At runtime the process can allocate more memory dynamically into an area "
+"called the <em>heap</em>, and store arguments and variables into another "
+"area called the <em>stack</em>."
+msgstr ""
+"Behom spustenia môže proces dynamicky alokovať viac pamäte do oblasti "
+"nazývanej <em>hald (heap)</em> a ukladať argumenty a premenné do inej "
+"oblasti nazývanej <em>zásobník (stack)</em>."
+
+#. (itstool) path: item/p
+#: C/memory-map-use.page:75
+msgid ""
+"The program itself and each of the shared libraries has three entries each, "
+"one for the read-execute text segment, one for the read-write data segment "
+"and one for a read-only data segment. Both data segments need to be paged "
+"out at swap time."
+msgstr ""
+"Samotný program a každá zo zdieľaných knižníc má tri záznamy: jeden pre "
+"čitateľno-spustiteľný textový segment, jeden pre čitateľno-zapisovateľný "
+"dátový segment a jeden pre čitateľný dátový segment. Oba dátové segmenty je "
+"potrebné pri výmene vypísať."
+
+#. (itstool) path: table/title
+#: C/memory-map-use.page:83
+msgid "Properties"
+msgstr "Vlastnosti"
+
+#. (itstool) path: td/p
+#: C/memory-map-use.page:85
+msgid "Filename"
+msgstr "Názov súboru"
+
+#. (itstool) path: td/p
+#: C/memory-map-use.page:86
+msgid ""
+"The location of a shared library that is currently used by the process. If "
+"this field is blank, the memory information in this row describes memory "
+"that is owned by the process whose name is displayed above the memory-map "
+"table."
+msgstr ""
+"Lokácia zdieľanej knižnice, ktorú proces v súčasnosti používa. Ak je toto "
+"pole prázdne, pamäťové informácie v tomto riadku opisujú pamäť, ktorá patrí "
+"procesu, ktorého názov je uvedený nad tabuľkou mapy pamäte."
+
+#. (itstool) path: td/p
+#: C/memory-map-use.page:92
+msgid "VM Start"
+msgstr "Začiatok VM"
+
+#. (itstool) path: td/p
+#: C/memory-map-use.page:93
+msgid ""
+"The address at which the memory segment begins. VM Start, VM End and VM "
+"Offset together specify the location on disk to which the shared library is "
+"mapped."
+msgstr ""
+"Adresa, na ktorej začína pamäťový segment. Začiatok VM, koniec VM a posun VM "
+"spolu určujú polohu na disku, kam je zdieľaná knižnica mapovaná."
+
+#. (itstool) path: td/p
+#: C/memory-map-use.page:98
+msgid "VM End"
+msgstr "Koniec VM"
+
+#. (itstool) path: td/p
+#: C/memory-map-use.page:99
+msgid "The address at which the memory segment ends."
+msgstr "Adresa, na ktorej pamäťový segment končí."
+
+#. (itstool) path: td/p
+#: C/memory-map-use.page:102
+msgid "VM Size"
+msgstr "Veľkosť VM"
+
+#. (itstool) path: td/p
+#: C/memory-map-use.page:103
+msgid "The size of the memory segment."
+msgstr "Veľkosť pamäťového segmentu."
+
+#. (itstool) path: td/p
+#: C/memory-map-use.page:106
+msgid "Flags"
+msgstr "Príznaky"
+
+#. (itstool) path: td/p
+#: C/memory-map-use.page:107
+msgid ""
+"The following flags describe the different types of memory-segment access "
+"that the process can have:"
+msgstr ""
+"Nasledujúce príznaky opisujú rôzne typy prístupu k pamäťovému segmentu, "
+"ktoré môže proces mať:"
+
+#. (itstool) path: item/title
+#: C/memory-map-use.page:111
+msgid "<gui>p</gui>"
+msgstr "<gui>p</gui>"
+
+#. (itstool) path: item/p
+#: C/memory-map-use.page:112
+msgid ""
+"The memory segment is private to the process, and is not accessible to other "
+"processes."
+msgstr ""
+"Pamäťový segment je súkromný pre proces a nie je prístupný iným procesom."
+
+#. (itstool) path: item/title
+#: C/memory-map-use.page:116
+msgid "<gui>r</gui>"
+msgstr "<gui>r</gui>"
+
+#. (itstool) path: item/p
+#: C/memory-map-use.page:117
+msgid "The process has permission to read from the memory segment."
+msgstr "Proces má povolenie čítať z pamäťového segmentu."
+
+#. (itstool) path: item/title
+#: C/memory-map-use.page:120
+msgid "<gui>s</gui>"
+msgstr "<gui>s</gui>"
+
+#. (itstool) path: item/p
+#: C/memory-map-use.page:121
+msgid "The memory segment is shared with other processes."
+msgstr "Pamäťový segment je zdieľaný s inými procesmi."
+
+#. (itstool) path: item/title
+#: C/memory-map-use.page:124
+msgid "<gui>w</gui>"
+msgstr "<gui>w</gui>"
+
+#. (itstool) path: item/p
+#: C/memory-map-use.page:125
+msgid "The process has permission to write into the memory segment."
+msgstr "Proces má povolenie zapisovať do pamäťového segmentu."
+
+#. (itstool) path: item/title
+#: C/memory-map-use.page:128
+msgid "<gui>x</gui>"
+msgstr "<gui>x</gui>"
+
+#. (itstool) path: item/p
+#: C/memory-map-use.page:129
+msgid ""
+"The process has permission to execute instructions that are contained within "
+"the memory segment."
+msgstr ""
+"Proces má povolenie vykonávať inštrukcie obsiahnuté v pamäťovom segmente."
+
+#. (itstool) path: td/p
+#: C/memory-map-use.page:136
+msgid "VM Offset"
+msgstr "Posun VM"
+
+#. (itstool) path: td/p
+#: C/memory-map-use.page:137
+msgid ""
+"The location of the address within the memory segment, measured from VM "
+"Start."
+msgstr "Poloha adresy v rámci pamäťového segmentu, meraná od začiatku VM."
+
+#. (itstool) path: td/p
+#: C/memory-map-use.page:141
+msgid "Private, Shared, Clean, Dirty"
+msgstr "Súkromné, Zdieľané, Čisté, Špinavé"
+
+#. (itstool) path: item/p
+#: C/memory-map-use.page:148
+msgid "<em>private</em> pages are accessed by one process"
+msgstr "<em>súkromné</em> stránky sú prístupné jednému procesu"
+
+#. (itstool) path: item/p
+#: C/memory-map-use.page:150
+msgid "<em>shared</em> pages can be accessed by more than one process"
+msgstr "<em>zdieľané</em> stránky môžu byť prístupné viacerým procesom"
+
+#. (itstool) path: item/p
+#: C/memory-map-use.page:152
+msgid ""
+"<em>clean</em> pages have not yet been modified while in memory and can be "
+"discarded when designated to be swapped out"
+msgstr ""
+"<em>čisté</em> stránky neboli počas pobytu v pamäti upravené a môžu byť "
+"zahodené, keď sú určené na vypísanie do swapu"
+
+#. (itstool) path: item/p
+#: C/memory-map-use.page:155
+msgid ""
+"<em>dirty</em> pages have been modified while in memory and must be written "
+"to disk when designated to be swapped out"
+msgstr ""
+"<em>špinavé</em> stránky boli počas pobytu v pamäti upravené a musia byť "
+"zapísané na disk, keď sú určené na vypísanie do swapu"
+
+#. (itstool) path: td/p
+#: C/memory-map-use.page:160
+msgid "Device"
+msgstr "Zariadenie"
+
+#. (itstool) path: td/p
+#: C/memory-map-use.page:161
+msgid ""
+"The major and minor numbers of the device on which the shared library "
+"filename is located. Together these specify a partition on the system."
+msgstr ""
+"Hlavné a vedľajšie čísla zariadenia, na ktorom sa nachádza názov súboru "
+"zdieľanej knižnice. Spoločne tieto určujú oddiel v systéme."
+
+#. (itstool) path: td/p
+#: C/memory-map-use.page:166
+msgid "Inode"
+msgstr "Inod"
+
+#. (itstool) path: td/p
+#: C/memory-map-use.page:167
+msgid ""
+"The inode on the device from which the shared library location is loaded "
+"into memory. An inode is the structure the filesystem uses to store a file, "
+"and the number assigned to it is unique."
+msgstr ""
+"Inod na zariadení, z ktorého sa poloha zdieľanej knižnice načítava do "
+"pamäte. Inod je štruktúra, ktorú súborový systém používa na ukladanie súboru "
+"a číslo pridelené mu je jedinečné."
+
+#. (itstool) path: credit/name
+#: C/mem-check.page:24
+msgid "Ekaterina Gerasimova"
+msgstr "Ekaterina Gerasimova"
+
+#. (itstool) path: info/desc
+#: C/mem-check.page:28
+msgid ""
+"The <gui>Resources</gui> tab tells you how much of your computer's memory "
+"(RAM) is being used."
+msgstr "Záložka <gui>Prostriedky</gui> vám hovorí, koľko pamäte (RAM) vášho počítača sa využíva."
+
+#. (itstool) path: page/title
+#: C/mem-check.page:32
+msgid "How much memory is being used?"
+msgstr "Koľko pamäte sa využíva?"
+
+#. (itstool) path: page/p
+#: C/mem-check.page:41
+msgid "To check the current memory usage of your computer:"
+msgstr "Aby ste skontrolovali aktuálne využitie pamäte vášho počítača:"
+
+#. (itstool) path: page/p
+#: C/mem-check.page:49
+msgid ""
+"<gui>Memory and Swap History</gui> displays a running line graph for memory "
+"and swap as a percentage of the total available. These are plotted against "
+"time, with the current time at the right."
+msgstr ""
+"<gui>Pamäť a história swapu</gui> zobrazuje bežiaci čiarkový graf pre pamäť "
+"a swap ako percento celkovej dostupnej kapacity. Tieto sú vykreslené v "
+"závislosti od času, pričom aktuálny čas je vpravo."
+
+#. (itstool) path: note/p
+#: C/mem-check.page:54
+msgid ""
+"The color of each line is indicated by the pie graphs below. Click the pie "
+"graph to change the color of the line graph."
+msgstr ""
+"Farba každej čiary je uvedená koláčovými grafmi nižšie. Kliknutím na "
+"koláčový graf zmeníte farbu čiarkového grafu."
+
+#. (itstool) path: page/p
+#: C/mem-check.page:58
+msgid ""
+"The <gui>Memory</gui> pie graph shows memory usage in <link "
+"xref=\"units\">GiB</link> and as a percentage of the total available."
+msgstr ""
+"Koláčový graf <gui>Pamäť</gui> zobrazuje využitie pamäte v <link "
+"xref=\"units\">GiB</link> a ako percento celkovej dostupnej kapacity."
+
+#. (itstool) path: page/p
+#: C/mem-check.page:61
+msgid "To change the <gui>update interval</gui>:"
+msgstr "Aby ste zmenili <gui>interval aktualizácie</gui>:"
+
+#. (itstool) path: section/title
+#: C/mem-check.page:77
+msgid "Which processes are using the most memory?"
+msgstr "Ktoré procesy využívajú najviac pamäte?"
+
+#. (itstool) path: section/p
+#: C/mem-check.page:79
+msgid "To check which processes are using the most memory:"
+msgstr "Aby ste skontrolovali, ktoré procesy využívajú najviac pamäte:"
+
+#. (itstool) path: item/p
+#: C/mem-check.page:86
+msgid ""
+"Click the <gui>Memory</gui> column header to sort the processes according to "
+"memory use."
+msgstr ""
+"Kliknite na hlavičku stĺpca <gui>Pamäť</gui>, aby ste zoradili procesy podľa "
+"využitia pamäte."
+
+#. (itstool) path: note/p
+#: C/mem-check.page:89
+msgid ""
+"The arrow in the column header shows the sort direction; click again to "
+"reverse it. If the arrow points up, the processes using the most memory "
+"appear at the top of the list."
+msgstr ""
+"Šípka v hlavičke stĺpca ukazuje smer zoradenia; kliknutím znova ju obráťte. "
+"Ak šípka smeruje nahor, procesy využívajúce najviac pamäte sa objavia na "
+"vrchole zoznamu."
+
+#. (itstool) path: info/desc
+#: C/cpu-mem-normal.page:16
+msgid ""
+"If the computer is doing a lot of work, it will use more processor time and "
+"more memory."
+msgstr ""
+"Ak počítač vykonáva veľa práce, bude využívať viac času procesora a viac "
+"pamäte."
+
+#. (itstool) path: page/title
+#: C/cpu-mem-normal.page:19
+msgid "Is it normal for my computer to be using this much CPU or memory?"
+msgstr "Je normálne, že môj počítač využíva takto veľa procesora alebo pamäte?"
+
+#. (itstool) path: page/p
+#: C/cpu-mem-normal.page:21
+msgid ""
+"All of the programs running on your computer share CPU (processor) time and "
+"memory. If you run many programs at once, or if some programs are doing a "
+"lot of work, a higher percentage of both of these things will be used."
+msgstr ""
+"Všetky programy spustené vo vašom počítači zdieľajú čas procesora (CPU) a "
+"pamäť. Ak spustíte veľa programov naraz alebo ak niektoré programy "
+"vykonávajú veľa práce, bude využívané vyššie percento oboch týchto vecí."
+
+#. (itstool) path: page/p
+#: C/cpu-mem-normal.page:23
+msgid ""
+"If the CPU usage is around 100%, this means that your computer is trying to "
+"do more work than it has the capacity for. This is usually OK, but it means "
+"that programs may slow down a little. Computers tend to use close to 100% of "
+"the CPU when they are doing computationally-intensive things like running "
+"games."
+msgstr ""
+"Ak je využitie CPU okolo 100 %, znamená to, že váš počítač sa snaží vykonať "
+"viac práce, než má kapacitu. Zvyčajne je to v poriadku, ale znamená to, že "
+"programy sa môžu trochu spomaliť. Počítače majú tendenciu využívať takmer "
+"100 % CPU pri výpočtovo náročných úlohách, ako je spúšťanie hier."
+
+#. (itstool) path: page/p
+#: C/cpu-mem-normal.page:25
+msgid ""
+"If the processor is running at 100% for a long time, this could make your "
+"computer annoyingly slow. In this case, you should <link xref=\"process-"
+"identify-hog\">find out which program is using up so much CPU time</link>."
+msgstr ""
+"Ak procesor beží na 100 % dlhší čas, môže to váš počítač nepríjemne "
+"spomaliť. V takom prípade by ste mali <link xref=\"process-identify-"
+"hog\">zistiť, ktorý program využíva takto veľa času CPU</link>."
+
+#. (itstool) path: page/p
+#: C/cpu-mem-normal.page:27
+msgid ""
+"If the memory usage is close to 100%, this can slow things down a lot. This "
+"is because the computer will then try to use your hard disk as a temporary "
+"memory store, called <link xref=\"mem-swap\">swap memory</link>. Hard disks "
+"are much slower than the system memory."
+msgstr ""
+"Ak je využitie pamäte blízko 100 %, môže to veci veľmi spomaliť. Je to "
+"preto, že počítač sa potom pokúsi použiť váš pevný disk ako dočasné úložisko "
+"pamäte nazývané <link xref=\"mem-swap\">pamäť swap</link>. Pevné disky sú "
+"oveľa pomalšie ako systémová pamäť."
+
+#. (itstool) path: page/p
+#: C/cpu-mem-normal.page:29
+msgid ""
+"You can try to free up some system memory by closing some programs. If "
+"things get too slow, try restarting the computer."
+msgstr ""
+"Môžete sa pokúsiť uvoľniť niektorú systémovú pamäť zatvorením niektorých "
+"programov. Ak veci pôjdu príliš pomaly, skúste počítač reštartovať."
+
+#. (itstool) path: note/p
+#: C/cpu-mem-normal.page:32
+msgid ""
+"The memory shown in the <gui>Resources</gui> tab is <em>system memory</em> "
+"(also called RAM). This is used to hold programs temporarily, while they are "
+"running on the computer. This is not the same as a hard disk or other kinds "
+"of memory, which are used to store files and programs more permanently."
+msgstr "Pamäť zobrazená v záložke <gui>Prostriedky</gui> je <em>systémová pamäť</em> (tiež nazývaná RAM). Používa sa na dočasné uchovanie programov, kým bežia na počítači. Nie je to to isté ako pevný disk alebo iné druhy pamäte, ktoré slúžia na trvalejšie ukladanie súborov a programov."
+
+#. (itstool) path: info/desc
+#: C/fs-info.page:18
+msgid ""
+"Explanations of all of the fields shown in the <gui>File System</gui> tab."
+msgstr "Vysvetlenia všetkých polí zobrazených na karte <gui>File System</gui>."
+
+#. (itstool) path: page/title
+#: C/fs-info.page:21
+msgid "Learn what the File Systems information means"
+msgstr "Zistiť, čo znamenajú informácie o systémoch súborov"
+
+#. (itstool) path: page/p
+#: C/fs-info.page:23
+msgid ""
+"The File Systems tab lists which disks are attached to the computer, what "
+"they are named, and how much disk space is available on them."
+msgstr ""
+"Záložka Systémy súborov vypisuje, ktoré disky sú pripojené k počítaču, ako "
+"sa nazývajú a koľko miesta na disku je na nich dostupné."
+
+#. (itstool) path: item/p
+#: C/fs-info.page:27
+msgid ""
+"<gui>Device</gui> lists the name that the operating system has assigned to "
+"the disk. Every bit of computer hardware that is attached to the computer is "
+"given an entry in the <file>/dev</file> directory that is used to identify "
+"it. For hard disks, it will usually look something like <file>/dev/sda</"
+"file>."
+msgstr ""
+"<gui>Zariadenie</gui> vypisuje meno, ktoré operačný systém pridelil disku. "
+"Každý kus počítačového hardvéru pripojeného k počítaču má záznam v adresári "
+"<file>/dev</file>, ktorý sa používa na jeho identifikáciu. Pre pevné disky "
+"bude zvyčajne vyzerať niečo ako <file>/dev/sda</file>."
+
+#. (itstool) path: item/p
+#: C/fs-info.page:31
+msgid ""
+"<gui>Directory</gui> tells you where the disk or partition is <em>mounted</"
+"em>. Mounting is the technical term for making a disk or partition available "
+"for use. A disk can be physically connected to the computer, but unless it "
+"is also mounted, the files on it cannot be accessed. When a disk is mounted, "
+"it will be linked to a folder that you can then go to in order to access the "
+"files on the disk. For example, if the <gui>Directory</gui> is listed as "
+"<file>/media/disk</file>, you can access the files by going to the <file>/"
+"media/disk</file> folder on your computer."
+msgstr "<gui>Adresár</gui> vám povie, kde je disk alebo oddiel <em>pripojený</em>. Pripojenie je technický termín pre sprístupnenie disku alebo oddielu na použitie. Disk môže byť fyzicky pripojený k počítaču, ale ak nie je aj pripojený, súbory na ňom nie je možné prístupovať. Keď sa disk pripojí, bude prepojený s priečkou, do ktorej môžete potom ísť, aby ste prístupovali k súborom na disku. Napríklad, ak je <gui>Adresár</gui> uvedená ako <file>/media/disk</file>, môžete prístupovať k súborom tým, že prejdete do priečky <file>/media/disk</file> vo vašom počítači."
+
+#. (itstool) path: item/p
+#: C/fs-info.page:35
+msgid ""
+"<gui>Type</gui> tells you the type of <em>filesystem</em> that is used on "
+"the disk or partition. A filesystem specifies how the computer should store "
+"files on the disk. Some operating systems can only understand some "
+"filesystem types and not others, so it can be useful to check which "
+"filesystem an external hard disk uses, for example."
+msgstr ""
+"<gui>Typ</gui> vám povie typ <em>súborového systému</em>, ktorý sa používa "
+"na disku alebo oddiele. Súborový systém určuje, ako by mal počítač ukladať "
+"súbory na disk. Niektoré operačné systémy rozumejú len niektorým typom "
+"súborových systémov a iným nie, takže môže byť užitočné skontrolovať, aký "
+"súborový systém používa externý pevný disk."
+
+#. (itstool) path: item/p
+#: C/fs-info.page:39
+msgid ""
+"<gui>Total</gui> shows the total capacity of the disk and <gui>Available</"
+"gui> shows how much of that capacity is available to use for files and "
+"programs. <gui>Used</gui> shows how much disk space is already being used."
+msgstr ""
+"<gui>Celkom</gui> zobrazuje celkovú kapacitu disku a <gui>Dostupné</gui> "
+"ukazuje, koľko z tejto kapacity je k dispozícii na použitie pre súbory a "
+"programy. <gui>Použité</gui> zobrazuje, koľko miesta na disku sa už využíva."
+
+#. (itstool) path: page/p
+#: C/fs-info.page:44
+msgid ""
+"The sum of Used and Available will not necessarily add up to the Total. This "
+"is because some disk space might be reserved for use by the system. The "
+"important number to look at is the Available column, as this tells you how "
+"much disk space you can actually use."
+msgstr ""
+"Súčet Použité a Dostupné nemusí nutne vyjadrovať Celkom. Je to preto, že "
+"niektorý priestor na disku môže byť vyhradený pre použitie systémom. "
+"Dôležitým číslom, ktoré treba sledovať, je stĺpec Dostupné, pretože vám "
+"hovorí, koľko miesta na disku môžete skutočne použiť."
+
+#. (itstool) path: page/p
+#: C/fs-info.page:45
+msgid ""
+"You might also find that the Total doesn't match up with the advertised "
+"capacity of your hard disk. This is normal, and happens for a couple of "
+"reasons. One is that hard disk manufacturers use a slightly different way of "
+"counting disk capacity to everyone else. Another is that some disk space "
+"might be reserved for use by the operating system. If there is a big "
+"difference from the capacity you expect, it might be because your disk has "
+"been split up into multiple partitions."
+msgstr ""
+"Môžete tiež zistiť, že Celkom nezodpovedá inzerovanej kapacite vášho pevného "
+"disku. Je to normálne a stáva sa to z niekoľkých dôvodov. Jeden je ten, že "
+"výrobcovia pevných diskov používajú trochu odlišný spôsob počítania kapacity "
+"disku oproti ostatným. Ďalším je, že niektorý priestor na disku môže byť "
+"vyhradený pre použitie operačným systémom. Ak existuje veľký rozdiel oproti "
+"očakávanej kapacite, môže to byť preto, že váš disk bol rozdelený na viacero "
+"oddielov."
+
+#. (itstool) path: info/desc
+#: C/net-check.page:22
+msgid ""
+"The <gui>Resources</gui> tab shows you the volume of data that's passing "
+"over your network connections."
+msgstr "Záložka <gui>Prostriedky</gui> vám zobrazuje objem dát, ktoré prechádzajú cez vaše sieťové pripojenia."
+
+#. (itstool) path: page/title
+#: C/net-check.page:27
+msgid "Check network usage and connection speed"
+msgstr "Skontrolovať využitie siete a rýchlosť pripojenia"
+
+#. (itstool) path: page/p
+#: C/net-check.page:35
+msgid "To check the current network usage of your computer:"
+msgstr "Aby ste skontrolovali aktuálne využitie siete vášho počítača:"
+
+#. (itstool) path: item/p
+#: C/net-check.page:42
+msgid ""
+"<gui>Network History</gui> displays a running line graph for the volume of "
+"data passing over your network connections, split up into data received and "
+"sent. These are plotted against time, with the current time at the right."
+msgstr ""
+"<gui>História siete</gui> zobrazuje bežiaci čiarkový graf pre objem dát "
+"prechádzajúcich cez vaše sieťové pripojenia, rozdelený na prijaté a odoslané "
+"dáta. Tieto sú vykreslené v závislosti od času, pričom aktuálny čas je "
+"vpravo."
+
+#. (itstool) path: note/p
+#: C/net-check.page:46
+msgid ""
+"The color of each line is indicated by the down and up arrows (for "
+"<gui>Receiving</gui> and <gui>Sending</gui> respectively) underneath the "
+"graph. Click an arrow to change the color of the corresponding line graph."
+msgstr ""
+"Farba každej čiary je uvedená šípkami nadol a nahor (pre <gui>Prijímanie</"
+"gui> a <gui>Odosielanie</gui> v príslušnom poradí) pod grafom. Kliknutím na "
+"šípku zmeníte farbu príslušného čiarkového grafu."
+
+#. (itstool) path: item/p
+#: C/net-check.page:52
+msgid ""
+"Below the graph is shown <gui>Receiving</gui> and <gui>Sending</gui> <link "
+"xref=\"net-bits\">bit rate</link> or connection speed, as well as total data "
+"transferred in each direction."
+msgstr ""
+"Pod grafom je zobrazená rýchlosť <gui>Prijímanie</gui> a <gui>Odosielanie</"
+"gui> v <link xref=\"net-bits\">bitoch za sekundu</link>, alebo rýchlosť "
+"pripojenia, ako aj celkový prenesený objem dát v každom smere."
+
+#. (itstool) path: info/title
+#: C/index.page:7
+msgctxt "link:trail"
+msgid "System Monitor"
+msgstr "Monitor systému"
+
+#. (itstool) path: info/title
+#: C/index.page:8
+msgctxt "link"
+msgid "System Monitor"
+msgstr "Monitor systému"
+
+#. (itstool) path: info/title
+#: C/index.page:9
+msgctxt "text"
+msgid "System Monitor"
+msgstr "Monitor systému"
+
+#. (itstool) path: credit/name
+#: C/index.page:20
+msgid "Patrick Pace"
+msgstr "Patrick Pace"
+
+#. (itstool) path: credit/years
+#: C/index.page:22
+msgid "2017"
+msgstr "2017"
+
+#. (itstool) path: info/desc
+#: C/index.page:25
+msgid ""
+"System Monitor shows you what programs are running and how much processor "
+"time, memory, and disk space are being used."
+msgstr "Monitor systému vám ukazuje, ktoré programy bežia a koľko času procesora, pamäte a priestoru na disku sa využíva."
+
+#. (itstool) path: page/title
+#: C/index.page:29
+msgid "<_:media-1/> System Monitor"
+msgstr "<_:media-1/> Monitor systému"
+
+#. (itstool) path: page/p
+#: C/index.page:34
+msgid ""
+"<app>System Monitor</app> shows you what programs are running and how much "
+"processor time, memory, and disk space are being used."
+msgstr "<app>Monitor systému</app> vám ukazuje, ktoré programy bežia a koľko času procesora, pamäte a priestoru na disku sa využíva."
+
+#. (itstool) path: section/title
+#: C/index.page:37
+msgid "Monitoring the CPU"
+msgstr "Sledovanie procesora (CPU)"
+
+#. (itstool) path: section/title
+#: C/index.page:42
+msgid "Memory usage"
+msgstr "Využitie pamäte"
+
+#. (itstool) path: section/title
+#: C/index.page:47
+msgid "Questions about processes"
+msgstr "Otázky o procesoch"
+
+#. (itstool) path: section/title
+#: C/index.page:52
+msgid "Common tasks with processes"
+msgstr "Bežné úlohy s procesmi"
+
+#. (itstool) path: section/title
+#: C/index.page:57
+msgid "Information about file systems"
+msgstr "Informácie o systémoch súborov"
+
+#. (itstool) path: section/title
+#: C/index.page:62
+msgid "Network information"
+msgstr "Sieťové informácie"
+
+#. (itstool) path: section/title
+#: C/index.page:67
+msgid "Miscellaneous"
+msgstr "Rôzne"
+
+#. (itstool) path: info/desc
+#: C/process-kill.page:17
+msgid "If a program stops working or freezes, you can force it to close."
+msgstr ""
+"Ak sa program prestane pracovať alebo zasekne, môžete ho vynútiť ukončiť."
+
+#. (itstool) path: page/title
+#: C/process-kill.page:21
+msgid "Force Stop (\"kill\") a program immediately"
+msgstr "Okamžité vynútenie zastavenia programu („kill“)"
+
+#. (itstool) path: page/p
+#: C/process-kill.page:23
+msgid ""
+"If a program stops working or freezes, you can force it to close (\"kill\" "
+"it) using <app>System Monitor</app>. Go to the <gui>Processes</gui> tab and "
+"click to select the process you want to end. First, click <gui>End Process</"
+"gui> to try to let it exit cleanly."
+msgstr "Ak program prestane fungovať alebo zamrzne, môžete pomocou aplikácie <app>Monitor systému</app> vynútiť jeho zastavenie („kill“). Na karte <gui>Procesy</gui> vyberte kliknutím proces, ktorý chcete ukončiť. Najprv kliknite na <gui>Ukončiť proces…</gui>, aby mal proces možnosť riadne sa ukončiť."
+
+#. (itstool) path: page/p
+#: C/process-kill.page:25
+msgid ""
+"If the process does not close after a few seconds, right-click it and select "
+"<gui>Force Stop</gui> from the menu that appears."
+msgstr "Ak sa proces do niekoľkých sekúnd neukončí, kliknite naň pravým tlačidlom myši a v ponuke vyberte <gui>Vynútiť zastavenie</gui>."
+
+#. (itstool) path: page/p
+#: C/process-kill.page:27
+msgid ""
+"Using <gui>End Process</gui> tries to close the process properly, giving it "
+"time to save files and so on, whereas <gui>Force Stop</gui> forces it to "
+"close straight away. For some programs, this might mean that you lose "
+"unsaved files. You should always try <gui>End Process</gui> first."
+msgstr "Voľba <gui>Ukončiť proces…</gui> umožní procesu riadne sa ukončiť a dá mu čas napríklad na uloženie súborov. Voľba <gui>Vynútiť zastavenie</gui> ho zastaví okamžite. V niektorých programoch tak môžete prísť o neuložené súbory. Vždy najprv vyskúšajte <gui>Ukončiť proces…</gui>."
+
+#. (itstool) path: info/desc
+#: C/process-status.page:19
+msgid "The status of a process can be running, sleeping, stopped, or zombie."
+msgstr "Stav procesu môže byť bežiaci, spiaci, zastavený alebo zombík."
+
+#. (itstool) path: page/title
+#: C/process-status.page:22
+msgid "What do the process statuses mean?"
+msgstr "Čo znamenajú stavy procesov?"
+
+#. (itstool) path: page/p
+#: C/process-status.page:24
+msgid ""
+"The status of a process tells you whether it is currently doing something or "
+"not. There are four statuses that a process can have:"
+msgstr ""
+"Stav procesu vám hovorí, či v súčasnosti niečo robí alebo nie. Proces môže "
+"mať štyri stavy:"
+
+#. (itstool) path: item/title
+#: C/process-status.page:28
+msgid "Running"
+msgstr "Bežiaci"
+
+#. (itstool) path: item/p
+#: C/process-status.page:29
+msgid ""
+"Processes that are currently doing something (for example, a web browser "
+"loading a web page). Running processes are those that are actively using the "
+"processor (CPU)."
+msgstr ""
+"Procesy, ktoré v súčasnosti niečo robia (napríklad webový prehliadač "
+"načítavajúci webovú stránku). Bežiace procesy sú tie, ktoré aktívne "
+"využívajú procesor (CPU)."
+
+#. (itstool) path: item/title
+#: C/process-status.page:34
+msgid "Sleeping"
+msgstr "Spiaci"
+
+#. (itstool) path: item/p
+#: C/process-status.page:35
+msgid ""
+"Processes that are not currently doing anything (for example, because they "
+"are waiting for something to happen). They don't use any of the processor's "
+"time, but still take up memory. If they need to do something, they will "
+"\"wake up\" and change their status to <em>running</em>."
+msgstr ""
+"Procesy, ktoré v súčasnosti nič nerobia (napríklad preto, že čakajú na "
+"niečo, čo sa má stať). Nepoužívajú žiadny čas procesora, ale stále zaberajú "
+"pamäť. Ak potrebujú niečo urobiť, „prebudia sa\" a zmenia svoj stav na "
+"<em>bežiaci</em>."
+
+#. (itstool) path: item/title
+#: C/process-status.page:41
+msgid "Stopped"
+msgstr "Zastavený"
+
+#. (itstool) path: item/p
+#: C/process-status.page:42
+msgid ""
+"A <em>stopped</em> process is one that has been put to sleep manually. You "
+"might want to stop a process temporarily if it is using too much processing "
+"time, for example."
+msgstr ""
+"<em>Zastavený</em> proces je ten, ktorý bol manuálne uspatý. Napríklad "
+"môžete chcieť dočasne zastaviť proces, ak využíva príliš veľa času "
+"spracovania."
+
+#. (itstool) path: item/p
+#: C/process-status.page:45
+msgid ""
+"To do this, click the process in the <gui>Processes</gui> tab, then right-"
+"click it and select <gui>Pause</gui> from the menu that appears. You can "
+"wake it up again by clicking <gui>Resume</gui> on the same menu."
+msgstr "Na karte <gui>Procesy</gui> vyberte proces, kliknite naň pravým tlačidlom myši a v ponuke vyberte <gui>Pozastaviť</gui>. Proces môžete znova spustiť kliknutím na <gui>Pokračovať</gui> v tej istej ponuke."
+
+#. (itstool) path: item/title
+#: C/process-status.page:51
+msgid "Zombie"
+msgstr "Zombík"
+
+#. (itstool) path: item/p
+#: C/process-status.page:52
+msgid ""
+"A zombie process is one that has finished running and will never start "
+"again, but is being kept in the list of processes for some reason. This "
+"usually happens because it was started by another program that needs to know "
+"if it finished successfully or not, but which has not checked on the process "
+"yet."
+msgstr ""
+"Proces zombík je ten, ktorý dokončil beh a už sa nikdy nespustí znova, ale "
+"pre nejaký dôvod je stále v zozname procesov. Zvyčajne sa to stane preto, že "
+"bol spustený iným programom, ktorý potrebuje vedieť, či skončil úspešne "
+"alebo nie, ale ešte na proces nepozrel."
+
+#. (itstool) path: item/p
+#: C/process-status.page:57
+msgid ""
+"Zombie processes do not use any memory or processing time, and will "
+"eventually go away. You do not need to do anything to get rid of them."
+msgstr ""
+"Procesy zombíky nepoužívajú žiadnu pamäť ani čas spracovania a nakoniec "
+"zmiznú. Nemusíte robiť nič, aby ste sa ich zbavili."
+
+#. (itstool) path: page/p
+#: C/process-status.page:62
+msgid "The majority of processes will either be running or sleeping."
+msgstr "Väčšina procesov bude buď bežiacich, alebo spiacich."
+
+#. (itstool) path: info/desc
+#: C/fs-showall.page:16
+msgid "There are hidden file systems that the operating system uses."
+msgstr "Existujú skryté systémy súborov, ktoré používa operačný systém."
+
+#. (itstool) path: page/title
+#: C/fs-showall.page:19
+msgid "Show all file systems, including hidden and system ones"
+msgstr "Zobraziť všetky systémy súborov vrátane skrytých a systémových"
+
+#. (itstool) path: page/p
+#: C/fs-showall.page:21
+msgid ""
+"By default, the <gui>File Systems</gui> tab only shows disks and partitions "
+"that hold your files and applications. There are also a number of special "
+"filesystems that the operating system uses, but these are hidden by default."
+msgstr "Predvolene záložka <gui>Súborové systémy</gui> zobrazuje len disky a oddiely, ktoré obsahujú vaše súbory a aplikácie. Existuje aj niekoľko špeciálnych systémov súborov, ktoré používa operačný systém, ale tieto sú predvolene skryté."
+
+#. (itstool) path: page/p
+#: C/fs-showall.page:23
+msgid ""
+"To see these special filesystems, click <guiseq><gui>System Monitor</"
+"gui><gui>Preferences</gui></guiseq>, and under the <gui>File Systems</gui> "
+"tab, check <gui>Show all file systems</gui>."
+msgstr "Aby ste videli tieto špeciálne systémy súborov, kliknite na <guiseq><gui>Monitor systému</gui><gui>Nastavenia</gui></guiseq> a pod záložkou <gui>Súborové systémy</gui> zaškrtnite možnosť <gui>Zobraziť všetky systémy súborov</gui>."
+
+#. (itstool) path: page/p
+#: C/fs-showall.page:25
+msgid ""
+"Most of the entries in the list are \"virtual\" filesystems. These are not "
+"real disks or partitions. Instead, they are used by the operating system as "
+"a convenient layer of abstraction for various things, like managing hardware "
+"devices and storing temporary files. The system manages these automatically, "
+"so there is rarely any need for you to look at them yourself."
+msgstr ""
+"Väčšina položiek v zozname sú „virtuálne\" systémy súborov. Nie sú to "
+"skutočné disky ani oddiely. Namiesto toho ich operačný systém používa ako "
+"pohodlnú vrstvu abstrakcie pre rôce veci, ako je správa hardvérových "
+"zariadení a ukladanie dočasných súborov. Systém tieto riadi automaticky, "
+"takže zriedka existuje potreba, aby ste sa na ne pozerali sami."
